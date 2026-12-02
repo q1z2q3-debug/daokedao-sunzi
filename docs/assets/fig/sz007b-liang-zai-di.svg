@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">作战 · 因粮于敌</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">远输之费不在粮价，在路程；粮在敌，不在道。</text>
+
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="146" width="200" height="52" fill="none" stroke="#E2D9C8"/>
+    <text x="144" y="168" text-anchor="middle">取 用 于 国</text>
+    <text x="144" y="187" font-size="12" fill="#7C6D5C" text-anchor="middle">器用、兵员，起手之本</text>
+    <rect x="280" y="146" width="200" height="52" fill="none" stroke="#9A4B2A"/>
+    <text x="380" y="168" text-anchor="middle">因 粮 于 敌</text>
+    <text x="380" y="187" font-size="12" fill="#9A4B2A" text-anchor="middle">续战之本</text>
+    <rect x="516" y="146" width="200" height="52" fill="none" stroke="#E2D9C8"/>
+    <text x="616" y="168" text-anchor="middle">军 食 可 足</text>
+    <text x="616" y="187" font-size="12" fill="#7C6D5C" text-anchor="middle">结果，非目的</text>
+  </g>
+  <line x1="244" y1="172" x2="280" y2="172" stroke="#C9BFAC"/>
+  <line x1="480" y1="172" x2="516" y2="172" stroke="#C9BFAC"/>
+
+  <text x="44" y="228" font-size="12" fill="#9A4B2A" letter-spacing="2">两笔不在军费账上的账</text>
+  <rect x="44" y="240" width="330" height="60" fill="none" stroke="#E2D9C8"/>
+  <text x="58" y="264" font-size="13" fill="#3A322A">百姓之费　十去其七</text>
+  <text x="58" y="286" font-size="12" fill="#7C6D5C">远输、近师贵卖、丘役之迫</text>
+  <rect x="386" y="240" width="330" height="60" fill="none" stroke="#E2D9C8"/>
+  <text x="400" y="264" font-size="13" fill="#3A322A">公家之费　十去其六</text>
+  <text x="400" y="286" font-size="12" fill="#7C6D5C">破车、罢马、甲胄矢弩、丘牛大车</text>
+
+  <rect x="44" y="316" width="672" height="56" fill="none" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="60" y="340" font-size="13" fill="#3A322A">换算：食敌一钟 ＝ 吾二十钟　·　食敌秆一石 ＝ 吾二十石</text>
+  <text x="60" y="361" font-size="12" fill="#7C6D5C">二十者，远输之约数；故此句是算术，不是妙计。</text>
+
+  <text x="44" y="398" font-size="12.5" fill="#7C6D5C">边界：取于敌之公仓者为因粮；取于民者为掠——差在「有无敌之境」。</text>
+  <text x="44" y="422" font-size="12.5" fill="#7C6D5C">役不再籍：一征再征，则田荒；田荒则明年无粮，粮账明年自破。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="19" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">粮在敌，不在道。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ007</text>
+</svg>
