@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">计 · 庙算</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">算在庙堂，不在战场；胜负在算时已见，不在阵上才分。</text>
+
+  <rect x="44" y="146" width="150" height="58" fill="none" stroke="#C9BFAC"/>
+  <text x="119" y="170" font-size="14" fill="#3A322A" text-anchor="middle">庙 堂</text>
+  <text x="119" y="192" font-size="12" fill="#7C6D5C" text-anchor="middle">要不要打</text>
+
+  <line x1="194" y1="175" x2="246" y2="175" stroke="#C9BFAC"/>
+  <text x="220" y="166" font-size="12" fill="#7C6D5C" text-anchor="middle">算</text>
+
+  <rect x="246" y="146" width="150" height="58" fill="none" stroke="#C9BFAC"/>
+  <text x="321" y="170" font-size="14" fill="#3A322A" text-anchor="middle">四 路</text>
+  <text x="321" y="192" font-size="12" fill="#7C6D5C" text-anchor="middle">多算之实</text>
+
+  <line x1="396" y1="175" x2="448" y2="175" stroke="#C9BFAC"/>
+  <text x="422" y="166" font-size="12" fill="#7C6D5C" text-anchor="middle">战</text>
+
+  <rect x="448" y="146" width="150" height="58" fill="none" stroke="#C9BFAC"/>
+  <text x="523" y="170" font-size="14" fill="#3A322A" text-anchor="middle">战 场</text>
+  <text x="523" y="192" font-size="12" fill="#7C6D5C" text-anchor="middle">怎么打</text>
+
+  <line x1="598" y1="175" x2="650" y2="175" stroke="#9A4B2A" stroke-width="0.8" stroke-dasharray="4 4"/>
+  <text x="660" y="170" font-size="12" fill="#9A4B2A">验</text>
+  <text x="660" y="190" font-size="11" fill="#7C6D5C">复盘</text>
+
+  <text x="44" y="240" font-size="12" fill="#9A4B2A" letter-spacing="2">四路推演 · 缺一路即单算</text>
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="252" width="160" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="280">我 胜</text>
+    <rect x="216" y="252" width="160" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="230" y="280">我 败</text>
+    <rect x="388" y="252" width="160" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="402" y="280">敌 胜</text>
+    <rect x="560" y="252" width="156" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="574" y="280">僵 持</text>
+  </g>
+  <text x="44" y="322" font-size="12" fill="#7C6D5C">每路各写两行：触发条件、应对之力。写不出应对者，此路未算。</text>
+
+  <text x="44" y="356" font-size="12" fill="#9A4B2A" letter-spacing="2">三件必备 · 缺一即伪庙算</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="44" y="382">一　固定议事表（五事七计）</text>
+    <text x="300" y="382">二　一个反对席位（须记录）</text>
+    <text x="560" y="382">三　退出条件栏</text>
+  </g>
+
+  <text x="44" y="410" font-size="12" fill="#7C6D5C">「无算」是另一类，不是程度之差：少算可补，无算无从补。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="19" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">胜负不在阵上分，在算时定。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ004</text>
+</svg>
