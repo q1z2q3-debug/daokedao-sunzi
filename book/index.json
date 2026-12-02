@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.0",
- "count": 1,
+ "version": "0.1.1",
+ "count": 2,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 10483,
- "section_total": 14,
+ "full_bytes": 21577,
+ "section_total": 28,
  "sections": [
   "章旨",
   "原文",
@@ -25,7 +25,7 @@
   "少年读"
  ],
  "pian": {
-  "计篇": 1
+  "计篇": 2
  },
  "chapters": [
   {
@@ -134,6 +134,115 @@
      "title": "少年读",
      "start": 8971,
      "end": 10483
+    }
+   ]
+  },
+  {
+   "id": "SZ002",
+   "slug": "sz002",
+   "pian": "计篇",
+   "pian_no": 1,
+   "zhang_no": 2,
+   "title": "计·五事七计",
+   "section_count": 14,
+   "题目": "先把自己这五格填满，再去量别人。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ002.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ002.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz002.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz002.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz002a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz002a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz002b-wu-shi-wei-jing.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz002b-wu-shi-wei-jing.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 10483,
+   "full_end": 21577,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 10513,
+     "end": 10776
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 10776,
+     "end": 11401
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 11401,
+     "end": 12007
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 12007,
+     "end": 13479
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 13479,
+     "end": 14266
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 14266,
+     "end": 14867
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 14867,
+     "end": 15301
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 15301,
+     "end": 16151
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 16151,
+     "end": 16828
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 16828,
+     "end": 17500
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 17500,
+     "end": 18306
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 18306,
+     "end": 19352
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 19352,
+     "end": 20077
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 20077,
+     "end": 21577
     }
    ]
   }
