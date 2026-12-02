@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">计 · 因利制权</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">算定于内，势成于外；势不是力气，是借力。</text>
+
+  <g font-size="14" fill="#3A322A">
+    <text x="44" y="164">算</text><text x="92" y="164" font-size="12" fill="#7C6D5C">庙算五事七计</text>
+    <text x="212" y="164">利</text><text x="260" y="164" font-size="12" fill="#7C6D5C">已有之势可因</text>
+    <text x="380" y="164">势</text><text x="428" y="164" font-size="12" fill="#7C6D5C">因利而制权</text>
+  </g>
+  <g stroke="#C9BFAC">
+    <line x1="72" y1="172" x2="200" y2="172"/>
+    <line x1="240" y1="172" x2="368" y2="172"/>
+    <line x1="408" y1="172" x2="536" y2="172"/>
+  </g>
+
+  <line x1="380" y1="196" x2="380" y2="372" stroke="#9A4B2A" stroke-width="1"/>
+  <text x="380" y="212" font-size="11" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">界</text>
+
+  <text x="44" y="204" font-size="12" fill="#9A4B2A" letter-spacing="2">界内 · 对敌</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="44" y="234">示形　能而示不能</text>
+    <text x="44" y="264">诱取　利而诱之</text>
+    <text x="44" y="294">避就　实而备·强而避</text>
+    <text x="44" y="324">挠离　怒而挠·亲而离</text>
+    <text x="44" y="354">乘隙　攻其无备</text>
+  </g>
+
+  <text x="408" y="204" font-size="12" fill="#7C6D5C" letter-spacing="2">界外 · 不可</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="408" y="234">客户　虚假宣传</text>
+    <text x="408" y="264">同伴　权术驭下</text>
+    <text x="408" y="294">契约　趁危避责</text>
+    <text x="408" y="324">公众　放假消息</text>
+    <text x="408" y="354">平民　攻其无备</text>
+  </g>
+
+  <text x="44" y="392" font-size="12" fill="#7C6D5C">成立三条件：有敌我 · 有生死 · 无契约。缺一，即出界。</text>
+  <text x="44" y="416" font-size="12" fill="#7C6D5C">「不可先传」是留白，不是无备：有算有备而变，是机变；无算无备而变，是乱来。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="18" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">诡只对敌；对内用诡，赢一次，输一生。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ003</text>
+</svg>

@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.1",
- "count": 2,
+ "version": "0.1.2",
+ "count": 3,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 21577,
- "section_total": 28,
+ "full_bytes": 33551,
+ "section_total": 42,
  "sections": [
   "章旨",
   "原文",
@@ -25,7 +25,7 @@
   "少年读"
  ],
  "pian": {
-  "计篇": 2
+  "计篇": 3
  },
  "chapters": [
   {
@@ -243,6 +243,115 @@
      "title": "少年读",
      "start": 20077,
      "end": 21577
+    }
+   ]
+  },
+  {
+   "id": "SZ003",
+   "slug": "sz003",
+   "pian": "计篇",
+   "pian_no": 1,
+   "zhang_no": 3,
+   "title": "计·因利制权",
+   "section_count": 14,
+   "题目": "诡道只对敌；对内用诡，赢一次，输一生。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ003.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ003.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz003.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz003.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz003a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz003a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz003b-gui-zhi-dui-di.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz003b-gui-zhi-dui-di.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 21577,
+   "full_end": 33551,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 21607,
+     "end": 21894
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 21894,
+     "end": 22285
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 22285,
+     "end": 22813
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 22813,
+     "end": 24246
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 24246,
+     "end": 24934
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 24934,
+     "end": 25763
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 25763,
+     "end": 26230
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 26230,
+     "end": 28001
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 28001,
+     "end": 28756
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 28756,
+     "end": 29398
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 29398,
+     "end": 30281
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 30281,
+     "end": 31231
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 31231,
+     "end": 32060
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 32060,
+     "end": 33551
     }
    ]
   }
