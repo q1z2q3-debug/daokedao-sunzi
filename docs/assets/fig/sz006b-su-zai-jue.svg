@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">作战 · 拙速</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">速是「决」，不是「赶」；久是「害」，不是「稳」。</text>
+
+  <rect x="44" y="146" width="320" height="240" fill="none" stroke="#E2D9C8"/>
+  <text x="64" y="174" font-size="13" fill="#9A4B2A" letter-spacing="2">拙 速 · 一次办完</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="64" y="202">算清　—　条目在，情形在</text>
+    <text x="64" y="228">备足　—　粮械人与冗余</text>
+    <text x="64" y="254">打准　—　一处着力，不打第二回</text>
+    <text x="64" y="280">收净　—　胜后不再添账</text>
+  </g>
+  <text x="64" y="312" font-size="12.5" fill="#7C6D5C">许其拙：阵不必奇，路不必巧。</text>
+  <text x="64" y="336" font-size="12.5" fill="#7C6D5C">不许其乱：粗而快，只是把败提前。</text>
+  <text x="64" y="366" font-size="12.5" fill="#9A4B2A">条件：完成标准写在事前。</text>
+
+  <rect x="396" y="146" width="320" height="240" fill="none" stroke="#E2D9C8"/>
+  <text x="416" y="174" font-size="13" fill="#9A4B2A" letter-spacing="2">巧 久 · 四级之害</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="416" y="204">一　钝兵挫锐　　→　战力</text>
+    <text x="416" y="232">二　攻城力屈　　→　手段</text>
+    <text x="416" y="260">三　国用不足　　→　国力</text>
+    <text x="416" y="288">四　诸侯乘弊　　→　外患</text>
+  </g>
+  <text x="416" y="318" font-size="12.5" fill="#7C6D5C">前三级可补，第四级不可补。</text>
+  <text x="416" y="342" font-size="12.5" fill="#7C6D5C">「虽有智者，不能善其后。」</text>
+  <text x="416" y="372" font-size="12.5" fill="#9A4B2A">戒：以「稳」为名的无退出线。</text>
+
+  <text x="44" y="410" font-size="12.5" fill="#7C6D5C">唯独例：王翦坚壁一年而破楚——久有明条件、有退出线，非「巧之久」。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="19" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">宁拙而速，不巧而久。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ006</text>
+</svg>
