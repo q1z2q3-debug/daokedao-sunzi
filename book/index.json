@@ -1,0 +1,141 @@
+{
+ "book": "润泽说 道可道之孙子兵法",
+ "version": "0.1.0",
+ "count": 1,
+ "total": 64,
+ "license": "CC BY-NC-SA 4.0",
+ "author": "润泽（Runze）",
+ "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
+ "full_bytes": 10483,
+ "section_total": 14,
+ "sections": [
+  "章旨",
+  "原文",
+  "校勘",
+  "字义与句读",
+  "今译",
+  "兵要",
+  "十一家",
+  "分寸与边界",
+  "义理",
+  "时代之问",
+  "跨典",
+  "存疑",
+  "双卡",
+  "少年读"
+ ],
+ "pian": {
+  "计篇": 1
+ },
+ "chapters": [
+  {
+   "id": "SZ001",
+   "slug": "sz001",
+   "pian": "计篇",
+   "pian_no": 1,
+   "zhang_no": 1,
+   "title": "计·国之大事",
+   "section_count": 14,
+   "题目": "兵学第一课，不是怎么打，是要不要打。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz001.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz001.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz001a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz001a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz001b-xian-suan-er-hou-zhan.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz001b-xian-suan-er-hou-zhan.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 950,
+   "full_end": 10483,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 980,
+     "end": 1270
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 1270,
+     "end": 1374
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 1374,
+     "end": 1858
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 1858,
+     "end": 2919
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 2919,
+     "end": 3056
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 3056,
+     "end": 3695
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 3695,
+     "end": 4219
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 4219,
+     "end": 4969
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 4969,
+     "end": 5592
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 5592,
+     "end": 6375
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 6375,
+     "end": 7215
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 7215,
+     "end": 8272
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 8272,
+     "end": 8971
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 8971,
+     "end": 10483
+    }
+   ]
+  }
+ ]
+}
