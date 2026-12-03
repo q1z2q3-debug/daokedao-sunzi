@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">谋攻 · 知胜有五</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">君有君界，将有将权；界乱则惑，权夺则疑。</text>
+
+  <text x="44" y="150" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 君之三患</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="174">縻军　不知不可进而谓之进、不可退而谓之退</text>
+    <text x="44" y="196">士惑　不知三军之事而同三军之政</text>
+    <text x="44" y="218">士疑　不知三军之权而同三军之任</text>
+  </g>
+  <text x="44" y="240" font-size="12.5" fill="#9A4B2A">三军既惑且疑 → 诸侯之难至 → 是谓乱军引胜</text>
+
+  <text x="44" y="266" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 知胜五条</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="290">一　知可以战与不可以战</text>
+    <text x="300" y="290">二　识众寡之用</text>
+    <text x="540" y="290">三　上下同欲</text>
+    <text x="44" y="312">四　以虞待不虞</text>
+    <text x="300" y="312" fill="#9A4B2A">五　将能而君不御</text>
+    <text x="540" y="312" font-size="12" fill="#7C6D5C">缺三条以上，即不打</text>
+  </g>
+
+  <text x="44" y="340" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 三知三果</text>
+  <g font-size="12.5">
+    <rect x="44" y="350" width="212" height="46" fill="none" stroke="#9A4B2A"/>
+    <text x="58" y="370" fill="#3A322A">知彼 · 知己</text>
+    <text x="58" y="388" fill="#9A4B2A">百战不殆</text>
+
+    <rect x="272" y="350" width="212" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="286" y="370" fill="#3A322A">不知彼 · 知己</text>
+    <text x="286" y="388" fill="#7C6D5C">一胜一负</text>
+
+    <rect x="500" y="350" width="216" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="514" y="370" fill="#3A322A">不知彼 · 不知己</text>
+    <text x="514" y="388" fill="#7C6D5C">每战必殆</text>
+  </g>
+  <text x="44" y="418" font-size="12" fill="#7C6D5C">知己是底线，知彼是上限；今人常只做自家的报表，不做对手的功课。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">知彼知己，百战不殆。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">「殆」是危不是败：知者亦危，只是不殆。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ013</text>
+</svg>
