@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 以迂为直，以患为利</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">所争者非地，乃时；先到一刻，胜过兵多一倍。</text>
+
+  <rect x="44" y="146" width="240" height="92" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="170" font-size="13" fill="#3A322A" letter-spacing="1">迂 · 患</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="60" y="194">远、险、无人</text>
+    <text x="60" y="216">无备之隙在此</text>
+  </g>
+
+  <rect x="520" y="146" width="196" height="92" fill="none" stroke="#9A4B2A"/>
+  <text x="536" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">直 · 利</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="536" y="194">近、快、先至</text>
+    <text x="536" y="216">后人发，先人至</text>
+  </g>
+
+  <text x="380" y="186" font-size="15" fill="#9A4B2A" text-anchor="middle">→</text>
+  <text x="380" y="210" font-size="12" fill="#7C6D5C" text-anchor="middle">诱之以利</text>
+  <text x="380" y="228" font-size="12" fill="#7C6D5C" text-anchor="middle">使敌不觉</text>
+
+  <text x="44" y="268" font-size="12" fill="#9A4B2A" letter-spacing="2">争利价目表：路愈长，至者愈少</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="292">百里而争利　　　擒三将军　　　十一而至</text>
+    <text x="44" y="314">五十里而争利　　蹶上将军　　　半至</text>
+    <text x="44" y="336">三十里而争利　　三分之二至</text>
+  </g>
+  <text x="392" y="292" font-size="12" fill="#7C6D5C">举军而争利，则不及。</text>
+  <text x="392" y="314" font-size="12" fill="#7C6D5C">委军而争利，则辎重捐。</text>
+  <text x="392" y="336" font-size="12" fill="#9A4B2A">三亡：无辎重、无粮食、无委积。</text>
+
+  <text x="44" y="366" font-size="12" fill="#7C6D5C">史证：邓艾阴平七百里，行无人之地，裹毡推转而下，先至江由，刘禅降。</text>
+  <text x="44" y="388" font-size="12" fill="#7C6D5C">剑阁之守回已不及——近路之大军，仍在近路上。</text>
+  <text x="44" y="412" font-size="12" fill="#9A4B2A">界：迂须有目的，险须先知可通；弃辎重求速，是以危为利之误读。</text>
+
+  <line x1="44" y1="440" x2="716" y2="440" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="468" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">以迂为直，以患为利。</text>
+  <text x="380" y="494" font-size="12" fill="#7C6D5C" text-anchor="middle">后于人发，先于人至。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ027</text>
+</svg>
