@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 避其锐气，击其惰归</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">气不是恒量，是变量；兵法由此从「力」进入「时」。</text>
+
+  <text x="44" y="156" font-size="12" fill="#9A4B2A" letter-spacing="2">三气有节：一日之影</text>
+  <rect x="44" y="170" width="150" height="86" fill="none" stroke="#9A4B2A"/>
+  <text x="119" y="196" font-size="13" fill="#9A4B2A" text-anchor="middle">朝 · 锐</text>
+  <text x="119" y="218" font-size="12" fill="#7C6D5C" text-anchor="middle">初至之锋</text>
+  <text x="119" y="240" font-size="12" fill="#7C6D5C" text-anchor="middle">不可当</text>
+
+  <rect x="214" y="170" width="150" height="86" fill="none" stroke="#DCD5C8"/>
+  <text x="289" y="196" font-size="13" fill="#3A322A" text-anchor="middle">昼 · 惰</text>
+  <text x="289" y="218" font-size="12" fill="#7C6D5C" text-anchor="middle">中段渐怠</text>
+  <text x="289" y="240" font-size="12" fill="#7C6D5C" text-anchor="middle">可扰之</text>
+
+  <rect x="384" y="170" width="150" height="86" fill="none" stroke="#9A4B2A"/>
+  <text x="459" y="196" font-size="13" fill="#9A4B2A" text-anchor="middle">暮 · 归</text>
+  <text x="459" y="218" font-size="12" fill="#7C6D5C" text-anchor="middle">气敛思还</text>
+  <text x="459" y="240" font-size="12" fill="#7C6D5C" text-anchor="middle">可击之</text>
+
+  <text x="600" y="218" font-size="12" fill="#9A4B2A">避其锐，</text>
+  <text x="600" y="240" font-size="12" fill="#9A4B2A">击其惰归。</text>
+
+  <text x="44" y="284" font-size="12" fill="#9A4B2A" letter-spacing="2">夺气与夺心，两种打法</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="308">夺气：靠等——扰之、疲之、疑之，促其气衰</text>
+    <text x="44" y="330">夺心：靠击——一次被看穿、一次被算中，将心即动</text>
+  </g>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="392" y="308">等的人，先要自己气不散。</text>
+    <text x="392" y="330">空等则气散，等时须练、备、探、守。</text>
+  </g>
+
+  <text x="44" y="362" font-size="12" fill="#7C6D5C">我亦有朝暮：以我之暮，击彼之朝，是自送。</text>
+  <text x="44" y="384" font-size="12" fill="#7C6D5C">史证：夷陵七八月不战，待蜀军舍舟就步、处处结营，一把茅而破四十余营。</text>
+  <text x="44" y="408" font-size="12" fill="#9A4B2A">界：夺气之术不可施于内；以拖延、以疑言消磨同伴，非兵法。</text>
+
+  <line x1="44" y1="440" x2="716" y2="440" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="468" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">避其锐气，击其惰归。</text>
+  <text x="380" y="494" font-size="12" fill="#7C6D5C" text-anchor="middle">三军可夺气，将军可夺心。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ030</text>
+</svg>
