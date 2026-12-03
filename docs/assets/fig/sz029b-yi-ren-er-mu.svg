@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 金鼓旌旗：一人之耳目</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">人之耳目有限：声不远、视不达。承认此限，才设器。</text>
+
+  <rect x="44" y="146" width="300" height="110" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="170" font-size="13" fill="#3A322A" letter-spacing="1">耳 · 金鼓</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="60" y="194">言不相闻，故为金鼓</text>
+    <text x="60" y="216">鼓进、金退，一听而定</text>
+    <text x="60" y="238">夜战多火鼓</text>
+  </g>
+
+  <rect x="416" y="146" width="300" height="110" fill="none" stroke="#9A4B2A"/>
+  <text x="432" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">目 · 旌旗</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="432" y="194">视不相见，故为旌旗</text>
+    <text x="432" y="216">旗左旗右，一望而知</text>
+    <text x="432" y="238">昼战多旌旗</text>
+  </g>
+
+  <text x="380" y="212" font-size="15" fill="#9A4B2A" text-anchor="middle">→</text>
+
+  <text x="44" y="284" font-size="12" fill="#9A4B2A" letter-spacing="2">一之后：两条军法</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="306">勇者不得独进　—— 纵勇冒进，号令即坏</text>
+    <text x="44" y="328">怯者不得独退　—— 法令可止，须及时止</text>
+  </g>
+  <text x="392" y="306" font-size="12" fill="#7C6D5C">用众之难，在多而如一。</text>
+  <text x="392" y="328" font-size="12" fill="#7C6D5C">人愈多，号令愈须简。</text>
+
+  <text x="44" y="360" font-size="12" fill="#9A4B2A" letter-spacing="2">器之三问</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="384">几只在发令？多源即无源</text>
+    <text x="44" y="406">止得住最强者否？止不住则法只对弱者有效</text>
+    <text x="44" y="428">器跟得上场景否？远程、异步，旧器多已失效</text>
+  </g>
+  <text x="44" y="450" font-size="12" fill="#9A4B2A">界：法为众行而立，非为立威而设。</text>
+
+  <line x1="44" y1="466" x2="716" y2="458" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="490" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">金鼓旌旗者，所以一人之耳目也。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ029</text>
+</svg>
