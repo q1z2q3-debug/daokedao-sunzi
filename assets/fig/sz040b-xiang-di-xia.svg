@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">相敌（下）：从不足处看人</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">六不足各有其形；号令之烦，反见其弱。</text>
+
+  <rect x="44" y="140" width="166" height="174" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="164" font-size="12.5" fill="#9A4B2A" letter-spacing="1">士之六不足</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="58" y="188">饥：杖而立</text>
+    <text x="58" y="210">渴：汲而先饮</text>
+    <text x="58" y="232">劳：见利不进</text>
+    <text x="58" y="254">恐：夜呼</text>
+    <text x="58" y="276">乱：旌旗动</text>
+    <text x="58" y="298">倦：吏怒</text>
+  </g>
+
+  <rect x="226" y="140" width="190" height="174" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="240" y="164" font-size="12.5" fill="#9A4B2A" letter-spacing="1">将之四败</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="240" y="188">将不重：军自扰</text>
+    <text x="240" y="210">失众：低声与众言</text>
+    <text x="240" y="232">窘：数赏</text>
+    <text x="240" y="254">困：数罚</text>
+    <text x="240" y="276" fill="#7C6D5C">极：先暴后畏众</text>
+    <text x="240" y="298" fill="#7C6D5C">虚：来委谢</text>
+  </g>
+
+  <rect x="432" y="140" width="284" height="174" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="446" y="164" font-size="12.5" fill="#9A4B2A" letter-spacing="1">穷寇之形</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="446" y="188">粟马、肉食 —— 以粮饲马</text>
+    <text x="446" y="210">军无悬甀 —— 毁其炊器</text>
+    <text x="446" y="232">不返其舍 —— 断其归念</text>
+  </g>
+  <text x="446" y="262" font-size="11.5" fill="#8A7E6D">不是强，是无退路；</text>
+  <text x="446" y="282" font-size="11.5" fill="#8A7E6D">故穷寇勿迫。</text>
+  <text x="446" y="306" font-size="11.5" fill="#8A7E6D">鸟集营上 —— 营已空。</text>
+
+  <line x1="44" y1="336" x2="716" y2="336" stroke="#DCD5C8"/>
+  <text x="44" y="360" font-size="12" fill="#9A4B2A" letter-spacing="2">最难一判</text>
+  <text x="44" y="384" font-size="13.5" fill="#3A322A">兵怒而相迎，久而不合，又不相去，必谨察之。</text>
+  <text x="44" y="406" font-size="11.5" fill="#8A7E6D">待援？内争？候时？三者不察，则「谨」字失守。</text>
+  <text x="44" y="430" font-size="11.5" fill="#8A7E6D">史证：垓下兵少食尽，夜闻四面楚歌，「大惊」二字，先溃于心。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">必谨察之。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">兵之败，先败于疲；疲有形，形可读。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ040</text>
+</svg>
