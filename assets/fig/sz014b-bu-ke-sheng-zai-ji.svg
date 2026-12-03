@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军形 · 先为不可胜</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">不可胜在己，可胜在敌；胜可知，而不可为。</text>
+
+  <rect x="44" y="146" width="322" height="196" fill="none" stroke="#9A4B2A"/>
+  <text x="60" y="172" font-size="13" fill="#9A4B2A" letter-spacing="2">己 · 不可胜（守）</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="198">粮足　——　日飨士、储于仓</text>
+    <text x="60" y="222">械利　——　器不窳、甲不阙</text>
+    <text x="60" y="246">士练　——　习骑射、识号令</text>
+    <text x="60" y="270">法明　——　约可守、赏罚信</text>
+  </g>
+  <text x="60" y="298" font-size="12" fill="#7C6D5C">藏于九地之下：藏弱点、藏意图。</text>
+  <text x="60" y="320" font-size="12" fill="#7C6D5C">四项俱，则守可久；缺一，则守有漏。</text>
+
+  <rect x="394" y="146" width="322" height="196" fill="none" stroke="#E2D9C8"/>
+  <text x="410" y="172" font-size="13" fill="#7C6D5C" letter-spacing="2">敌 · 可胜（攻）</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="410" y="198">敌粮　——　道远、仓少、运断</text>
+    <text x="410" y="222">敌将　——　骄、疑、不相能</text>
+    <text x="410" y="246">敌盟　——　离心、无援、观望</text>
+    <text x="410" y="270">敌令　——　朝令夕改、上下疑</text>
+  </g>
+  <text x="410" y="298" font-size="12" fill="#7C6D5C">动于九天之上：一见其隙，迅而不留。</text>
+  <text x="410" y="320" font-size="12" fill="#7C6D5C">敌不露隙，是我未造势；不造势而怪敌，是自欺。</text>
+
+  <text x="44" y="366" font-size="12.5" fill="#3A322A">守则不足，攻则有余——不足而攻，是以短击长。</text>
+  <text x="44" y="390" font-size="12.5" fill="#3A322A">自保而后全胜：不能自保而求全胜，则两失。</text>
+  <text x="44" y="414" font-size="12.5" fill="#7C6D5C">「胜可知」是可以算，「不可为」是不可以造；此语治一切必胜之妄念。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">先为不可胜，以待敌之可胜。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">能为不可胜；不能使敌之可胜。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ014</text>
+</svg>

@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.12",
- "count": 13,
+ "version": "0.1.13",
+ "count": 14,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 137911,
- "section_total": 182,
+ "full_bytes": 147946,
+ "section_total": 196,
  "sections": [
   "章旨",
   "原文",
@@ -27,7 +27,8 @@
  "pian": {
   "计篇": 4,
   "作战篇": 4,
-  "谋攻篇": 5
+  "谋攻篇": 5,
+  "形篇": 1
  },
  "chapters": [
   {
@@ -50,92 +51,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 1029,
-   "full_end": 10562,
+   "full_start": 1064,
+   "full_end": 10597,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 1059,
-     "end": 1349
+     "start": 1094,
+     "end": 1384
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 1349,
-     "end": 1453
+     "start": 1384,
+     "end": 1488
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 1453,
-     "end": 1937
+     "start": 1488,
+     "end": 1972
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 1937,
-     "end": 2998
+     "start": 1972,
+     "end": 3033
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 2998,
-     "end": 3135
+     "start": 3033,
+     "end": 3170
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 3135,
-     "end": 3774
+     "start": 3170,
+     "end": 3809
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 3774,
-     "end": 4298
+     "start": 3809,
+     "end": 4333
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 4298,
-     "end": 5048
+     "start": 4333,
+     "end": 5083
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 5048,
-     "end": 5671
+     "start": 5083,
+     "end": 5706
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 5671,
-     "end": 6454
+     "start": 5706,
+     "end": 6489
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 6454,
-     "end": 7294
+     "start": 6489,
+     "end": 7329
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 7294,
-     "end": 8351
+     "start": 7329,
+     "end": 8386
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 8351,
-     "end": 9050
+     "start": 8386,
+     "end": 9085
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 9050,
-     "end": 10562
+     "start": 9085,
+     "end": 10597
     }
    ]
   },
@@ -159,92 +160,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 10562,
-   "full_end": 21656,
+   "full_start": 10597,
+   "full_end": 21691,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 10592,
-     "end": 10855
+     "start": 10627,
+     "end": 10890
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 10855,
-     "end": 11480
+     "start": 10890,
+     "end": 11515
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 11480,
-     "end": 12086
+     "start": 11515,
+     "end": 12121
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 12086,
-     "end": 13558
+     "start": 12121,
+     "end": 13593
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 13558,
-     "end": 14345
+     "start": 13593,
+     "end": 14380
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 14345,
-     "end": 14946
+     "start": 14380,
+     "end": 14981
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 14946,
-     "end": 15380
+     "start": 14981,
+     "end": 15415
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 15380,
-     "end": 16230
+     "start": 15415,
+     "end": 16265
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 16230,
-     "end": 16907
+     "start": 16265,
+     "end": 16942
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 16907,
-     "end": 17579
+     "start": 16942,
+     "end": 17614
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 17579,
-     "end": 18385
+     "start": 17614,
+     "end": 18420
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 18385,
-     "end": 19431
+     "start": 18420,
+     "end": 19466
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 19431,
-     "end": 20156
+     "start": 19466,
+     "end": 20191
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 20156,
-     "end": 21656
+     "start": 20191,
+     "end": 21691
     }
    ]
   },
@@ -268,92 +269,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 21656,
-   "full_end": 33630,
+   "full_start": 21691,
+   "full_end": 33665,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 21686,
-     "end": 21973
+     "start": 21721,
+     "end": 22008
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 21973,
-     "end": 22364
+     "start": 22008,
+     "end": 22399
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 22364,
-     "end": 22892
+     "start": 22399,
+     "end": 22927
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 22892,
-     "end": 24325
+     "start": 22927,
+     "end": 24360
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 24325,
-     "end": 25013
+     "start": 24360,
+     "end": 25048
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 25013,
-     "end": 25842
+     "start": 25048,
+     "end": 25877
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 25842,
-     "end": 26309
+     "start": 25877,
+     "end": 26344
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 26309,
-     "end": 28080
+     "start": 26344,
+     "end": 28115
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 28080,
-     "end": 28835
+     "start": 28115,
+     "end": 28870
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 28835,
-     "end": 29477
+     "start": 28870,
+     "end": 29512
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 29477,
-     "end": 30360
+     "start": 29512,
+     "end": 30395
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 30360,
-     "end": 31310
+     "start": 30395,
+     "end": 31345
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 31310,
-     "end": 32139
+     "start": 31345,
+     "end": 32174
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 32139,
-     "end": 33630
+     "start": 32174,
+     "end": 33665
     }
    ]
   },
@@ -377,92 +378,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 33630,
-   "full_end": 43404,
+   "full_start": 33665,
+   "full_end": 43439,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 33654,
-     "end": 33980
+     "start": 33689,
+     "end": 34015
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 33980,
-     "end": 34169
+     "start": 34015,
+     "end": 34204
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 34169,
-     "end": 34467
+     "start": 34204,
+     "end": 34502
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 34467,
-     "end": 35438
+     "start": 34502,
+     "end": 35473
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 35438,
-     "end": 35726
+     "start": 35473,
+     "end": 35761
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 35726,
-     "end": 36670
+     "start": 35761,
+     "end": 36705
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 36670,
-     "end": 37071
+     "start": 36705,
+     "end": 37106
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 37071,
-     "end": 38367
+     "start": 37106,
+     "end": 38402
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 38367,
-     "end": 39068
+     "start": 38402,
+     "end": 39103
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 39068,
-     "end": 39632
+     "start": 39103,
+     "end": 39667
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 39632,
-     "end": 40289
+     "start": 39667,
+     "end": 40324
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 40289,
-     "end": 41152
+     "start": 40324,
+     "end": 41187
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 41152,
-     "end": 41829
+     "start": 41187,
+     "end": 41864
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 41829,
-     "end": 43404
+     "start": 41864,
+     "end": 43439
     }
    ]
   },
@@ -486,92 +487,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 43404,
-   "full_end": 54172,
+   "full_start": 43439,
+   "full_end": 54207,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 43437,
-     "end": 43894
+     "start": 43472,
+     "end": 43929
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 43894,
-     "end": 44109
+     "start": 43929,
+     "end": 44144
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 44109,
-     "end": 44905
+     "start": 44144,
+     "end": 44940
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 44905,
-     "end": 45772
+     "start": 44940,
+     "end": 45807
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 45772,
-     "end": 46065
+     "start": 45807,
+     "end": 46100
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 46065,
-     "end": 47129
+     "start": 46100,
+     "end": 47164
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 47129,
-     "end": 47695
+     "start": 47164,
+     "end": 47730
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 47695,
-     "end": 49018
+     "start": 47730,
+     "end": 49053
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 49018,
-     "end": 49722
+     "start": 49053,
+     "end": 49757
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 49722,
-     "end": 50262
+     "start": 49757,
+     "end": 50297
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 50262,
-     "end": 50934
+     "start": 50297,
+     "end": 50969
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 50934,
-     "end": 51902
+     "start": 50969,
+     "end": 51937
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 51902,
-     "end": 52564
+     "start": 51937,
+     "end": 52599
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 52564,
-     "end": 54172
+     "start": 52599,
+     "end": 54207
     }
    ]
   },
@@ -595,92 +596,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 54172,
-   "full_end": 64818,
+   "full_start": 54207,
+   "full_end": 64853,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 54199,
-     "end": 54668
+     "start": 54234,
+     "end": 54703
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 54668,
-     "end": 55011
+     "start": 54703,
+     "end": 55046
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 55011,
-     "end": 55757
+     "start": 55046,
+     "end": 55792
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 55757,
-     "end": 56437
+     "start": 55792,
+     "end": 56472
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 56437,
-     "end": 56888
+     "start": 56472,
+     "end": 56923
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 56888,
-     "end": 57994
+     "start": 56923,
+     "end": 58029
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 57994,
-     "end": 58497
+     "start": 58029,
+     "end": 58532
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 58497,
-     "end": 59709
+     "start": 58532,
+     "end": 59744
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 59709,
-     "end": 60407
+     "start": 59744,
+     "end": 60442
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 60407,
-     "end": 60971
+     "start": 60442,
+     "end": 61006
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 60971,
-     "end": 61606
+     "start": 61006,
+     "end": 61641
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 61606,
-     "end": 62442
+     "start": 61641,
+     "end": 62477
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 62442,
-     "end": 63050
+     "start": 62477,
+     "end": 63085
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 63050,
-     "end": 64818
+     "start": 63085,
+     "end": 64853
     }
    ]
   },
@@ -704,92 +705,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 64818,
-   "full_end": 75709,
+   "full_start": 64853,
+   "full_end": 75744,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 64851,
-     "end": 65287
+     "start": 64886,
+     "end": 65322
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 65287,
-     "end": 65773
+     "start": 65322,
+     "end": 65808
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 65773,
-     "end": 66627
+     "start": 65808,
+     "end": 66662
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 66627,
-     "end": 67469
+     "start": 66662,
+     "end": 67504
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 67469,
-     "end": 68090
+     "start": 67504,
+     "end": 68125
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 68090,
-     "end": 69094
+     "start": 68125,
+     "end": 69129
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 69094,
-     "end": 69642
+     "start": 69129,
+     "end": 69677
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 69642,
-     "end": 70926
+     "start": 69677,
+     "end": 70961
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 70926,
-     "end": 71570
+     "start": 70961,
+     "end": 71605
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 71570,
-     "end": 72140
+     "start": 71605,
+     "end": 72175
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 72140,
-     "end": 72769
+     "start": 72175,
+     "end": 72804
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 72769,
-     "end": 73587
+     "start": 72804,
+     "end": 73622
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 73587,
-     "end": 74189
+     "start": 73622,
+     "end": 74224
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 74189,
-     "end": 75709
+     "start": 74224,
+     "end": 75744
     }
    ]
   },
@@ -813,92 +814,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 75709,
-   "full_end": 86330,
+   "full_start": 75744,
+   "full_end": 86365,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 75745,
-     "end": 76274
+     "start": 75780,
+     "end": 76309
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 76274,
-     "end": 76565
+     "start": 76309,
+     "end": 76600
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 76565,
-     "end": 77275
+     "start": 76600,
+     "end": 77310
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 77275,
-     "end": 77959
+     "start": 77310,
+     "end": 77994
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 77959,
-     "end": 78370
+     "start": 77994,
+     "end": 78405
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 78370,
-     "end": 79582
+     "start": 78405,
+     "end": 79617
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 79582,
-     "end": 80130
+     "start": 79617,
+     "end": 80165
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 80130,
-     "end": 81249
+     "start": 80165,
+     "end": 81284
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 81249,
-     "end": 81842
+     "start": 81284,
+     "end": 81877
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 81842,
-     "end": 82358
+     "start": 81877,
+     "end": 82393
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 82358,
-     "end": 83107
+     "start": 82393,
+     "end": 83142
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 83107,
-     "end": 84003
+     "start": 83142,
+     "end": 84038
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 84003,
-     "end": 84629
+     "start": 84038,
+     "end": 84664
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 84629,
-     "end": 86330
+     "start": 84664,
+     "end": 86365
     }
    ]
   },
@@ -922,92 +923,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 86330,
-   "full_end": 96918,
+   "full_start": 86365,
+   "full_end": 96953,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 86363,
-     "end": 86838
+     "start": 86398,
+     "end": 86873
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 86838,
-     "end": 87122
+     "start": 86873,
+     "end": 87157
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 87122,
-     "end": 87904
+     "start": 87157,
+     "end": 87939
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 87904,
-     "end": 88519
+     "start": 87939,
+     "end": 88554
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 88519,
-     "end": 88931
+     "start": 88554,
+     "end": 88966
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 88931,
-     "end": 90040
+     "start": 88966,
+     "end": 90075
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 90040,
-     "end": 90597
+     "start": 90075,
+     "end": 90632
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 90597,
-     "end": 91824
+     "start": 90632,
+     "end": 91859
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 91824,
-     "end": 92486
+     "start": 91859,
+     "end": 92521
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 92486,
-     "end": 93005
+     "start": 92521,
+     "end": 93040
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 93005,
-     "end": 93749
+     "start": 93040,
+     "end": 93784
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 93749,
-     "end": 94555
+     "start": 93784,
+     "end": 94590
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 94555,
-     "end": 95187
+     "start": 94590,
+     "end": 95222
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 95187,
-     "end": 96918
+     "start": 95222,
+     "end": 96953
     }
    ]
   },
@@ -1031,92 +1032,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 96918,
-   "full_end": 107546,
+   "full_start": 96953,
+   "full_end": 107581,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 96951,
-     "end": 97402
+     "start": 96986,
+     "end": 97437
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 97402,
-     "end": 97677
+     "start": 97437,
+     "end": 97712
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 97677,
-     "end": 98534
+     "start": 97712,
+     "end": 98569
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 98534,
-     "end": 99237
+     "start": 98569,
+     "end": 99272
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 99237,
-     "end": 99659
+     "start": 99272,
+     "end": 99694
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 99659,
-     "end": 100678
+     "start": 99694,
+     "end": 100713
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 100678,
-     "end": 101256
+     "start": 100713,
+     "end": 101291
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 101256,
-     "end": 102435
+     "start": 101291,
+     "end": 102470
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 102435,
-     "end": 103034
+     "start": 102470,
+     "end": 103069
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 103034,
-     "end": 103598
+     "start": 103069,
+     "end": 103633
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 103598,
-     "end": 104231
+     "start": 103633,
+     "end": 104266
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 104231,
-     "end": 105028
+     "start": 104266,
+     "end": 105063
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 105028,
-     "end": 105693
+     "start": 105063,
+     "end": 105728
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 105693,
-     "end": 107546
+     "start": 105728,
+     "end": 107581
     }
    ]
   },
@@ -1140,92 +1141,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 107546,
-   "full_end": 117326,
+   "full_start": 107581,
+   "full_end": 117361,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 107588,
-     "end": 108042
+     "start": 107623,
+     "end": 108077
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 108042,
-     "end": 108233
+     "start": 108077,
+     "end": 108268
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 108233,
-     "end": 108940
+     "start": 108268,
+     "end": 108975
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 108940,
-     "end": 109507
+     "start": 108975,
+     "end": 109542
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 109507,
-     "end": 109746
+     "start": 109542,
+     "end": 109781
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 109746,
-     "end": 110750
+     "start": 109781,
+     "end": 110785
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 110750,
-     "end": 111313
+     "start": 110785,
+     "end": 111348
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 111313,
-     "end": 112513
+     "start": 111348,
+     "end": 112548
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 112513,
-     "end": 113079
+     "start": 112548,
+     "end": 113114
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 113079,
-     "end": 113598
+     "start": 113114,
+     "end": 113633
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 113598,
-     "end": 114212
+     "start": 113633,
+     "end": 114247
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 114212,
-     "end": 115024
+     "start": 114247,
+     "end": 115059
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 115024,
-     "end": 115686
+     "start": 115059,
+     "end": 115721
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 115686,
-     "end": 117326
+     "start": 115721,
+     "end": 117361
     }
    ]
   },
@@ -1249,92 +1250,92 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 117326,
-   "full_end": 127232,
+   "full_start": 117361,
+   "full_end": 127267,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 117359,
-     "end": 117744
+     "start": 117394,
+     "end": 117779
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 117744,
-     "end": 117920
+     "start": 117779,
+     "end": 117955
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 117920,
-     "end": 118720
+     "start": 117955,
+     "end": 118755
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 118720,
-     "end": 119391
+     "start": 118755,
+     "end": 119426
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 119391,
-     "end": 119660
+     "start": 119426,
+     "end": 119695
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 119660,
-     "end": 120646
+     "start": 119695,
+     "end": 120681
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 120646,
-     "end": 121158
+     "start": 120681,
+     "end": 121193
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 121158,
-     "end": 122355
+     "start": 121193,
+     "end": 122390
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 122355,
-     "end": 122933
+     "start": 122390,
+     "end": 122968
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 122933,
-     "end": 123506
+     "start": 122968,
+     "end": 123541
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 123506,
-     "end": 124192
+     "start": 123541,
+     "end": 124227
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 124192,
-     "end": 125025
+     "start": 124227,
+     "end": 125060
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 125025,
-     "end": 125694
+     "start": 125060,
+     "end": 125729
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 125694,
-     "end": 127232
+     "start": 125729,
+     "end": 127267
     }
    ]
   },
@@ -1358,92 +1359,201 @@
    "fig_width": 760,
    "fig_height": 540,
    "story_min_height": 1560,
-   "full_start": 127232,
-   "full_end": 137911,
+   "full_start": 127267,
+   "full_end": 137946,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 127265,
-     "end": 127650
+     "start": 127300,
+     "end": 127685
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 127650,
-     "end": 128274
+     "start": 127685,
+     "end": 128309
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 128274,
-     "end": 129089
+     "start": 128309,
+     "end": 129124
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 129089,
-     "end": 129746
+     "start": 129124,
+     "end": 129781
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 129746,
-     "end": 130439
+     "start": 129781,
+     "end": 130474
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 130439,
-     "end": 131347
+     "start": 130474,
+     "end": 131382
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 131347,
-     "end": 131883
+     "start": 131382,
+     "end": 131918
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 131883,
-     "end": 133119
+     "start": 131918,
+     "end": 133154
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 133119,
-     "end": 133661
+     "start": 133154,
+     "end": 133696
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 133661,
-     "end": 134126
+     "start": 133696,
+     "end": 134161
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 134126,
-     "end": 134840
+     "start": 134161,
+     "end": 134875
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 134840,
-     "end": 135574
+     "start": 134875,
+     "end": 135609
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 135574,
-     "end": 136170
+     "start": 135609,
+     "end": 136205
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 136170,
-     "end": 137911
+     "start": 136205,
+     "end": 137946
+    }
+   ]
+  },
+  {
+   "id": "SZ014",
+   "slug": "sz014",
+   "pian": "形篇",
+   "pian_no": 4,
+   "zhang_no": 1,
+   "title": "形·先为不可胜",
+   "section_count": 14,
+   "题目": "先为不可胜，以待敌之可胜。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ014.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ014.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz014.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz014.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz014a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz014a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz014b-bu-ke-sheng-zai-ji.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz014b-bu-ke-sheng-zai-ji.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 137946,
+   "full_end": 147946,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 137979,
+     "end": 138337
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 138337,
+     "end": 138714
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 138714,
+     "end": 139363
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 139363,
+     "end": 140097
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 140097,
+     "end": 140612
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 140612,
+     "end": 141436
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 141436,
+     "end": 141933
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 141933,
+     "end": 143025
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 143025,
+     "end": 143591
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 143591,
+     "end": 144065
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 144065,
+     "end": 144658
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 144658,
+     "end": 145482
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 145482,
+     "end": 146096
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 146096,
+     "end": 147946
     }
    ]
   }
