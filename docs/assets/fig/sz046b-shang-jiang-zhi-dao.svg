@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">上将之道：地是助，人是主</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">一个「助」字，把地放回该在的位置；一个「道」字，把命放回该在的位置。</text>
+
+  <text x="44" y="152" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 助</text>
+  <text x="44" y="176" font-size="13" fill="#3A322A">地形者，兵之助也 —— 能助兵，不能代兵。</text>
+
+  <text x="44" y="208" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 道</text>
+  <rect x="44" y="220" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="244" font-size="12" fill="#3A322A">战道必胜 —— 主曰无战，必战可也</text>
+  <text x="60" y="270" font-size="11.5" fill="#8A7E6D">算出来的「可战」，非抗命</text>
+  <rect x="396" y="220" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="244" font-size="12" fill="#3A322A">战道不胜 —— 主曰必战，无战可也</text>
+  <text x="412" y="270" font-size="11.5" fill="#8A7E6D">算出来的「不可战」，非避战</text>
+
+  <text x="44" y="318" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 宝</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="342">进不求名 —— 不为名而战</text>
+    <text x="44" y="366">退不避罪 —— 明知有罪而退，退为保民</text>
+    <text x="44" y="390">唯民是保，而利合于主</text>
+  </g>
+  <text x="44" y="412" font-size="11.5" fill="#8A7E6D">「合于主」一层最易忽略：守道而失其君，则道亦不能行。</text>
+  <text x="44" y="434" font-size="11.5" fill="#8A7E6D">史证：白起守战道而不攻邯郸，秦果败，然卒赐死于杜邮——道是，而「宝」未成。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">地形者，兵之助也。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">进不求名，退不避罪，唯民是保——国之宝也。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ046</text>
+</svg>
