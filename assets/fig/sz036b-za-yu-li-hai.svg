@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">九变 · 杂于利害</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">通九变者得地之利、得人之用；不通者，知亦无用。</text>
+
+  <text x="44" y="154" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 通</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="178">通九变之地利 → 知用兵　　不通九变之利 → 虽知地形，不得地之利</text>
+    <text x="44" y="200">不知九变之术 → 虽知五利，不得人之用</text>
+  </g>
+
+  <line x1="44" y1="218" x2="716" y2="218" stroke="#DCD5C8"/>
+  <text x="44" y="244" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 杂</text>
+
+  <rect x="44" y="256" width="320" height="70" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="280" font-size="12" fill="#9A4B2A">杂于利</text>
+  <text x="60" y="302" font-size="12.5" fill="#3A322A">而务可信也 —— 事可成</text>
+  <text x="60" y="320" font-size="11.5" fill="#8A7E6D">见利须问：害在何处</text>
+
+  <rect x="396" y="256" width="320" height="70" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="280" font-size="12" fill="#9A4B2A">杂于害</text>
+  <text x="412" y="302" font-size="12.5" fill="#3A322A">而患可解也 —— 祸可解</text>
+  <text x="412" y="320" font-size="11.5" fill="#8A7E6D">见害须问：利在何处</text>
+
+  <text x="44" y="356" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 驭（只对外）</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="380">屈诸侯者以害　　役诸侯者以业　　趋诸侯者以利</text>
+  </g>
+
+  <text x="44" y="408" font-size="12" fill="#9A4B2A" letter-spacing="2">四 · 恃</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="432">无恃其不来，恃吾有以待之　　无恃其不攻，恃吾有所不可攻也</text>
+  </g>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">智者之虑，必杂于利害。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">不恃敌之不来，恃己之有备。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ036</text>
+</svg>
