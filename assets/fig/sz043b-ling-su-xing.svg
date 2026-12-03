@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">令素行：素，然后可信</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">素者，平常也；法不是临阵才有的，是平日就在的。</text>
+
+  <rect x="44" y="140" width="320" height="96" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="166" font-size="12.5" fill="#9A4B2A">令素行 → 民服</text>
+  <text x="60" y="190" font-size="11.5" fill="#3A322A">法素立、素守、素教</text>
+  <text x="60" y="212" font-size="11.5" fill="#8A7E6D">令出而人自赴，不待三令五申</text>
+
+  <rect x="396" y="140" width="320" height="96" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="166" font-size="12.5" fill="#9A4B2A">令不素行 → 民不服</text>
+  <text x="412" y="190" font-size="11.5" fill="#3A322A">平日不管，临事忽严</text>
+  <text x="412" y="212" font-size="11.5" fill="#8A7E6D">人只当你发作，不当你是法</text>
+
+  <text x="44" y="268" font-size="12" fill="#9A4B2A" letter-spacing="2">三素</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="292">素立 —— 法先立，不立于临阵</text>
+    <text x="44" y="316">素守 —— 法一贯，不因亲疏而变</text>
+    <text x="44" y="340">素教 —— 平日练，临事只是取出</text>
+  </g>
+
+  <line x1="44" y1="356" x2="716" y2="356" stroke="#DCD5C8"/>
+  <text x="44" y="382" font-size="12" fill="#9A4B2A" letter-spacing="2">一简一严，皆是素</text>
+  <text x="44" y="404" font-size="12" fill="#3A322A">李广军极简易，然远斥候 —— 简中有不可简的一条。</text>
+  <text x="44" y="426" font-size="12" fill="#3A322A">程不识军极严整，军不得休息 —— 严在部伍，不在苛礼。</text>
+  <text x="44" y="444" font-size="11.5" fill="#8A7E6D">两军之法相反，而皆「未尝遇害」：要在「一贯」，不在「宽严」。</text>
+
+  <line x1="44" y1="458" x2="716" y2="458" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="480" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">令素行者，与众相得也。</text>
+  <text x="380" y="504" font-size="12" fill="#7C6D5C" text-anchor="middle">令与心一，则令不烦而人自劝。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ043</text>
+</svg>
