@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">虚实 · 形人而我无形</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">胜负的第一层不在阵上，在「谁看得见谁」。</text>
+
+  <rect x="44" y="146" width="300" height="108" fill="none" stroke="#9A4B2A"/>
+  <text x="60" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">形人 · 使敌显形</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="194">敌之形出，则不得不备</text>
+    <text x="60" y="216">备前则后寡，备左则右寡</text>
+    <text x="60" y="238">无所不备，则无所不寡</text>
+  </g>
+
+  <rect x="416" y="146" width="300" height="108" fill="none" stroke="#E2D9C8"/>
+  <text x="432" y="170" font-size="13" fill="#3A322A" letter-spacing="1">我无形 · 使我专一</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="432" y="194">形隐则地不可知、日不可知</text>
+    <text x="432" y="216">我专为一，敌分为十</text>
+    <text x="432" y="238">以十攻其一，则所与战者约</text>
+  </g>
+
+  <text x="380" y="196" font-size="15" fill="#9A4B2A" text-anchor="middle">→</text>
+
+  <text x="44" y="284" font-size="12" fill="#9A4B2A" letter-spacing="2">一句算术</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="308">我专为一　　　　　敌分为十</text>
+    <text x="44" y="330">以十攻其一　　　则我众而敌寡</text>
+    <text x="44" y="352">能以众击寡　　　所与战者约矣</text>
+  </g>
+  <text x="392" y="308" font-size="12" fill="#7C6D5C">寡者，备人者也。</text>
+  <text x="392" y="330" font-size="12" fill="#7C6D5C">众者，使人备己者也。</text>
+  <text x="392" y="352" font-size="12" fill="#9A4B2A">知战之地、战之日，可千里会战。</text>
+
+  <text x="44" y="382" font-size="12" fill="#7C6D5C">不知地、不知日：左不能救右，前不能救后，数十里尚不能救，况数里乎。</text>
+  <text x="44" y="404" font-size="12" fill="#7C6D5C">史证：贺若弼换防张旗，陈人数动而习常，济江之日弗觉。</text>
+  <text x="44" y="426" font-size="12" fill="#9A4B2A">界：隐其形于敌可，隐其事于同伴不可——此非一层之「形」。</text>
+
+  <line x1="44" y1="448" x2="716" y2="448" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">形人而我无形，则我专而敌分。</text>
+  <text x="380" y="499" font-size="12" fill="#7C6D5C" text-anchor="middle">胜可为也。敌虽众，可使无斗。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ024</text>
+</svg>
