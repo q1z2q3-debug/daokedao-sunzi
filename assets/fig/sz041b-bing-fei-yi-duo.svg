@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">兵非益多：少而合</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">多而散，不如少而合；一切增兵买械，皆须先过这三关。</text>
+
+  <rect x="44" y="140" width="208" height="118" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="166" font-size="12.5" fill="#9A4B2A" letter-spacing="1">并力</text>
+  <text x="60" y="188" font-size="11.5" fill="#3A322A">力聚于一处否？</text>
+  <text x="60" y="208" font-size="11.5" fill="#8A7E6D">号令一、赏罚一、目标一</text>
+  <text x="60" y="232" font-size="11.5" fill="#8A7E6D">合其力，不必收其权</text>
+
+  <rect x="272" y="140" width="208" height="118" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="288" y="166" font-size="12.5" fill="#9A4B2A" letter-spacing="1">料敌</text>
+  <text x="288" y="188" font-size="11.5" fill="#3A322A">敌算清否？我先算己。</text>
+  <text x="288" y="208" font-size="11.5" fill="#8A7E6D">有据之算为料</text>
+  <text x="288" y="232" font-size="11.5" fill="#8A7E6D">无据之断为猜</text>
+
+  <rect x="500" y="140" width="216" height="118" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="516" y="166" font-size="12.5" fill="#9A4B2A" letter-spacing="1">取人</text>
+  <text x="516" y="188" font-size="11.5" fill="#3A322A">人用当其长否？</text>
+  <text x="516" y="208" font-size="11.5" fill="#8A7E6D">一人之当，可抵千人</text>
+  <text x="516" y="232" font-size="11.5" fill="#8A7E6D">千人之众，可毁于一人</text>
+
+  <line x1="44" y1="282" x2="716" y2="282" stroke="#DCD5C8"/>
+  <text x="44" y="308" font-size="12" fill="#9A4B2A" letter-spacing="2">一戒 · 两死法</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="334">戒：武进 —— 恃武冒进，非谓不进；进须先算。</text>
+    <text x="44" y="358">死法一：无虑 —— 不谋而动，以众委敌。</text>
+    <text x="44" y="382">死法二：易敌 —— 轻之，则其形不复可读。</text>
+  </g>
+  <text x="44" y="406" font-size="11.5" fill="#8A7E6D">史证：白登之围，十辈言「可击」，刘敬一言「此必示羸」；</text>
+  <text x="44" y="426" font-size="11.5" fill="#8A7E6D">三十万骑围七日，而后知「无虑而易敌，必擒于人」非虚语。</text>
+
+  <line x1="44" y1="446" x2="716" y2="446" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">兵非益多，惟无武进。</text>
+  <text x="380" y="500" font-size="12" fill="#7C6D5C" text-anchor="middle">无虑而易敌者，必擒于人。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ041</text>
+</svg>
