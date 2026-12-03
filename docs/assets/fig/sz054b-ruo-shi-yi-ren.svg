@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">若使一人：越格，不越信</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">非常之时，破常法；破法之处，恰是不容破之处。</text>
+
+  <rect x="44" y="134" width="320" height="78" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="154" font-size="11.5" fill="#9A4B2A">施无法之赏</text>
+  <text x="58" y="174" font-size="11.5" fill="#3A322A">越「格」，不越「信」</text>
+  <text x="58" y="192" font-size="11.5" fill="#3A322A">赏不必重，兑须尽</text>
+
+  <rect x="396" y="134" width="320" height="78" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="154" font-size="11.5" fill="#9A4B2A">悬无政之令</text>
+  <text x="410" y="174" font-size="11.5" fill="#3A322A">临时立制，非常时立</text>
+  <text x="410" y="192" font-size="11.5" fill="#3A322A">常时立此，则法废</text>
+
+  <text x="44" y="240" font-size="12" fill="#9A4B2A" letter-spacing="2">减法：两句</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="262">犯之以事，勿告以言　·　给任务与标准，不给无穷之解</text>
+    <text x="44" y="282">犯之以利，勿告以害　·　使之趋利，不先告其险</text>
+  </g>
+  <text x="44" y="301" font-size="11" fill="#8A7E6D">「不告」是省疑，非「告以假情」——此为本章第一道边界。</text>
+
+  <text x="44" y="328" font-size="12" fill="#9A4B2A" letter-spacing="2">共害：三句</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="350">投之亡地然后存　·　陷之死地然后生</text>
+    <text x="44" y="370">夫众陷于害，然后能为胜败</text>
+  </g>
+  <text x="44" y="389" font-size="11" fill="#8A7E6D">同害则同心；不同害而同赏，赏尽则散。</text>
+
+  <rect x="44" y="402" width="672" height="34" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="424" font-size="11.5" fill="#3A322A">史证　铜马降众数十万，封其渠帅、自乘轻骑按行部陈，降者曰「推赤心置人腹中」——赏令可越，身与信不可越。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">犯三军之众，若使一人。</text>
+  <text x="380" y="501" font-size="12" fill="#7C6D5C" text-anchor="middle">一人者，非令使之，信使之。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ054</text>
+</svg>
