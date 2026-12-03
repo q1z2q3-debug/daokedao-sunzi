@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军形 · 立于不败之地</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">次序不可倒：先立地，再取果，然后求战。</text>
+
+  <rect x="44" y="146" width="200" height="54" fill="none" stroke="#E2D9C8"/>
+  <text x="144" y="168" font-size="13" fill="#3A322A" text-anchor="middle">立于不败之地</text>
+  <text x="144" y="188" font-size="11.5" fill="#7C6D5C" text-anchor="middle">己无可乘之隙</text>
+  <line x1="244" y1="173" x2="272" y2="173" stroke="#C9BFAC"/>
+  <rect x="272" y="146" width="200" height="54" fill="none" stroke="#E2D9C8"/>
+  <text x="372" y="168" font-size="13" fill="#3A322A" text-anchor="middle">不失敌之败</text>
+  <text x="372" y="188" font-size="11.5" fill="#7C6D5C" text-anchor="middle">敌有可乘之隙</text>
+  <line x1="472" y1="173" x2="500" y2="173" stroke="#9A4B2A"/>
+  <rect x="500" y="146" width="184" height="54" fill="none" stroke="#9A4B2A"/>
+  <text x="592" y="168" font-size="13" fill="#9A4B2A" text-anchor="middle">先胜而后求战</text>
+  <text x="592" y="188" font-size="11.5" fill="#7C6D5C" text-anchor="middle">战只是收取</text>
+
+  <text x="44" y="228" font-size="12" fill="#9A4B2A" letter-spacing="2">地之两种材料</text>
+
+  <rect x="44" y="240" width="322" height="150" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="264" font-size="13" fill="#9A4B2A">修 道 · 人 心</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="288">赏罚信　——　赏不逾时，罚不迁列</text>
+    <text x="60" y="310">教令一　——　贵贱同法，一说即行</text>
+    <text x="60" y="332">上下通　——　同衣食、分劳苦</text>
+  </g>
+  <text x="60" y="360" font-size="12" fill="#7C6D5C">道成口号者，赏罚必不信。</text>
+  <text x="60" y="380" font-size="12" fill="#7C6D5C">恩与法并行：有恩无法，恩成债。</text>
+
+  <rect x="394" y="240" width="322" height="150" fill="none" stroke="#E2D9C8"/>
+  <text x="410" y="264" font-size="13" fill="#9A4B2A">保 法 · 制 度</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="410" y="288">编制　——　什伍相保，行列有节</text>
+    <text x="410" y="310">号令　——　令行禁止，不以贵贱异</text>
+    <text x="410" y="332">训练　——　教戒为先，先教后战</text>
+  </g>
+  <text x="410" y="360" font-size="12" fill="#7C6D5C">法成繁文者，无人能守。</text>
+  <text x="410" y="380" font-size="12" fill="#7C6D5C">法之要在「可守」，不在「可观」。</text>
+
+  <text x="44" y="416" font-size="12.5" fill="#7C6D5C">能为胜败之政：执柄者亦受柄所制——政乱，则柄自失。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">先胜而后求战。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">败兵则先战而后求胜。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ016</text>
+</svg>
