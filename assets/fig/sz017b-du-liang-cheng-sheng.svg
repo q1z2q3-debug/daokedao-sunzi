@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军形 · 度地量胜</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">五环相生：一环错算，后环全错；链到「称」，胜负已见。</text>
+
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="146" width="118" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="103" y="168" text-anchor="middle">地</text>
+    <text x="103" y="187" font-size="11.5" fill="#7C6D5C" text-anchor="middle">广狭险易</text>
+    <rect x="176" y="146" width="118" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="235" y="168" text-anchor="middle">度</text>
+    <text x="235" y="187" font-size="11.5" fill="#7C6D5C" text-anchor="middle">丈尺可展</text>
+    <rect x="308" y="146" width="118" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="367" y="168" text-anchor="middle">量</text>
+    <text x="367" y="187" font-size="11.5" fill="#7C6D5C" text-anchor="middle">所容所积</text>
+    <rect x="440" y="146" width="118" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="499" y="168" text-anchor="middle">数</text>
+    <text x="499" y="187" font-size="11.5" fill="#7C6D5C" text-anchor="middle">可战之实</text>
+    <rect x="572" y="146" width="112" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="628" y="168" text-anchor="middle">称</text>
+    <text x="628" y="187" font-size="11.5" fill="#7C6D5C" text-anchor="middle">兵粮势之比</text>
+  </g>
+  <g stroke="#C9BFAC" stroke-width="0.8">
+    <line x1="162" y1="171" x2="176" y2="171"/><line x1="294" y1="171" x2="308" y2="171"/><line x1="426" y1="171" x2="440" y2="171"/><line x1="558" y1="171" x2="572" y2="171"/>
+  </g>
+  <line x1="628" y1="196" x2="628" y2="212" stroke="#9A4B2A"/>
+  <rect x="500" y="212" width="216" height="40" fill="none" stroke="#9A4B2A"/>
+  <text x="608" y="238" font-size="13" fill="#9A4B2A" text-anchor="middle">胜 · 称之结果</text>
+
+  <text x="44" y="252" font-size="12" fill="#9A4B2A" letter-spacing="2">两种称</text>
+  <text x="44" y="276" font-size="13" fill="#3A322A">以镒称铢——胜兵之势：一镒当五百七十六铢，如水之下。</text>
+  <text x="44" y="300" font-size="13" fill="#7C6D5C">以铢称镒——败兵之势：以轻举重，虽勇必折。</text>
+  <text x="44" y="324" font-size="12" fill="#7C6D5C">「称」最易失真：以己之全力比敌之一部，以账面之数比人之可战。</text>
+
+  <rect x="44" y="342" width="672" height="52" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="364" font-size="12.5" fill="#3A322A">形者，势之已成：若决积水于千仞之溪。水所以能决，因积得久、堤筑得牢。</text>
+  <text x="60" y="384" font-size="12.5" fill="#7C6D5C">无积而言决，是溃；无势而言形，是虚。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">称而后胜，形而后动。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">地生度，度生量，量生数，数生称，称生胜。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ017</text>
+</svg>
