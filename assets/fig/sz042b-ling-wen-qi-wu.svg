@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">令文齐武：恩在威先</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">用兵有两条路，两个失败都真实；中间只留一个窗口。</text>
+
+  <rect x="44" y="140" width="320" height="86" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="164" font-size="12.5" fill="#9A4B2A">失败一：罚之太早</text>
+  <text x="60" y="188" font-size="12" fill="#3A322A">卒未亲附而罚之 → 不服 → 难用</text>
+  <text x="60" y="210" font-size="11.5" fill="#8A7E6D">罚不以情，人不服法，先服其怨。</text>
+
+  <rect x="396" y="140" width="320" height="86" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="164" font-size="12.5" fill="#9A4B2A">失败二：罚之太晚</text>
+  <text x="412" y="188" font-size="12" fill="#3A322A">卒已亲附而罚不行 → 不可用</text>
+  <text x="412" y="210" font-size="11.5" fill="#8A7E6D">纵之，则前功尽弃；一次破例，法成虚设。</text>
+
+  <text x="44" y="262" font-size="12" fill="#9A4B2A" letter-spacing="2">窗口</text>
+  <text x="44" y="286" font-size="13" fill="#3A322A">先共苦，后立界，再行罚 —— 次序错了，两边都落空。</text>
+
+  <line x1="44" y1="306" x2="716" y2="306" stroke="#DCD5C8"/>
+  <text x="44" y="332" font-size="12" fill="#9A4B2A" letter-spacing="2">两柄</text>
+
+  <rect x="44" y="344" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="368" font-size="12.5" fill="#9A4B2A">令之以文</text>
+  <text x="60" y="386" font-size="12" fill="#3A322A">分食、问疾、赏信</text>
+  <text x="60" y="406" font-size="11.5" fill="#8A7E6D">立其心；非小恩收买</text>
+
+  <rect x="396" y="344" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="368" font-size="12.5" fill="#9A4B2A">齐之以武</text>
+  <text x="412" y="386" font-size="12" fill="#3A322A">法简、令一、行必</text>
+  <text x="412" y="406" font-size="11.5" fill="#8A7E6D">立其界；威生于法之必行</text>
+
+  <text x="44" y="438" font-size="11.5" fill="#8A7E6D">史证：吴起吮疽而使士卒肯死，法「赏不逾时，罚不迁列」——软的先垫，硬的才推得动。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">令之以文，齐之以武。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">是谓必取 —— 得其死力，然后可胜。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ042</text>
+</svg>
