@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">九地：九种人心</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="120" font-size="13.5" fill="#7C6D5C">地分九格，格各有心；心各有所向，法则随之。</text>
+
+  <rect x="44" y="136" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="158" font-size="12" fill="#9A4B2A">散地　·　思归</text>
+  <text x="58" y="180" font-size="11" fill="#3A322A">自战其地</text>
+  <text x="58" y="200" font-size="10.5" fill="#8A7E6D">一其志</text>
+
+  <rect x="272" y="136" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="158" font-size="12" fill="#9A4B2A">轻地　·　易返</text>
+  <text x="286" y="180" font-size="11" fill="#3A322A">入地未深</text>
+  <text x="286" y="200" font-size="10.5" fill="#8A7E6D">使相属</text>
+
+  <rect x="500" y="136" width="216" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="158" font-size="12" fill="#9A4B2A">争地　·　相争</text>
+  <text x="514" y="180" font-size="11" fill="#3A322A">我得彼亦得则利</text>
+  <text x="514" y="200" font-size="10.5" fill="#8A7E6D">先至</text>
+
+  <rect x="44" y="222" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="244" font-size="12" fill="#9A4B2A">交地　·　相通</text>
+  <text x="58" y="266" font-size="11" fill="#3A322A">我往彼来</text>
+  <text x="58" y="286" font-size="10.5" fill="#8A7E6D">谨其守</text>
+
+  <rect x="272" y="222" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="244" font-size="12" fill="#9A4B2A">衢地　·　可结</text>
+  <text x="286" y="266" font-size="11" fill="#3A322A">三属，先至得众</text>
+  <text x="286" y="286" font-size="10.5" fill="#8A7E6D">先结诸侯</text>
+
+  <rect x="500" y="222" width="216" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="244" font-size="12" fill="#9A4B2A">重地　·　易惊</text>
+  <text x="514" y="266" font-size="11" fill="#3A322A">入深，背城邑多</text>
+  <text x="514" y="286" font-size="10.5" fill="#8A7E6D">足食、示不返</text>
+
+  <rect x="44" y="308" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="330" font-size="12" fill="#9A4B2A">圮地　·　难行</text>
+  <text x="58" y="352" font-size="11" fill="#3A322A">山林险阻沮泽</text>
+  <text x="58" y="372" font-size="10.5" fill="#8A7E6D">亟去无留</text>
+
+  <rect x="272" y="308" width="214" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="330" font-size="12" fill="#9A4B2A">围地　·　被围</text>
+  <text x="286" y="352" font-size="11" fill="#3A322A">入隘归迂，以少击众</text>
+  <text x="286" y="372" font-size="10.5" fill="#8A7E6D">塞其阙</text>
+
+  <rect x="500" y="308" width="216" height="76" fill="#F5EDE3" stroke="#C9A98C"/>
+  <text x="514" y="330" font-size="12" fill="#9A4B2A">死地　·　无退</text>
+  <text x="514" y="352" font-size="11" fill="#3A322A">疾战则存，不疾战则亡</text>
+  <text x="514" y="372" font-size="10.5" fill="#8A7E6D">疾战</text>
+
+  <text x="44" y="396" font-size="11.5" fill="#8A7E6D">九地之数，数的是人心之向背；同一片地，入深与入浅，地即不同。</text>
+
+  <text x="44" y="420" font-size="12" fill="#9A4B2A" letter-spacing="2">史证</text>
+  <text x="44" y="442" font-size="11.5" fill="#8A7E6D">城濮：晋先结齐秦（衢地先至），退三舍以骄楚（轻地之让），终以交地横击其侧。</text>
+
+  <line x1="44" y1="464" x2="716" y2="464" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="486" font-size="15" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">九地者，九种人心。</text>
+  <text x="380" y="504" font-size="10.5" fill="#7C6D5C" text-anchor="middle">地将人心推向一方，将则借其势。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ049</text>
+</svg>
