@@ -11136,7 +11136,7 @@
 **图一 · 故事图**：图一 · 故事图 · 枣龟：一封书杀二将　[单独打开（raw HTML）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz063a.html)
 **图二 · 义理图**：图二 · 义理图 · 必索敌间　[原图 SVG（raw）](https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz063b-bi-suo-di-jian.svg)
 
-## SZ064　用间·上智为间
+## SZ064　用间·殷之兴也
 
 ### 一　章旨
 

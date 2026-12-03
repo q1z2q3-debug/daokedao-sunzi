@@ -95,10 +95,11 @@ json.dump({'book': '润泽说 道可道之孙子兵法', 'version': ver, 'count'
           open('book/index.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 lines = ['# 润泽说 道可道之孙子兵法', '',
-         '> 《孙子兵法》经传通释读本：十二公、二百五十五年、二百五十五篇；每篇固定十四节，'
-         '经依《十三经注疏》本，传用《左传》，异说入「存疑」。', '',
+         '> 《孙子兵法》兵学通释读本：十三篇、六十四章、八百九十六节；每章固定十四节。'
+         '底本宋本《十一家注孙子》（曹操注为主），参校《武经七书》本与银雀山汉墓竹简本，'
+         '异文入「校勘」不改正文。', '',
          '## 怎么取（先读这四条再动手）', '',
-         '1. 通读：读 `FULL.md`（约 0.2 MB；章 `##`、节 `###`，可按 index 的字节偏移定点切）。',
+         '1. 通读：读 `FULL.md`（约 %.1f MB；' % (__import__('os').path.getsize('book/FULL.md')/1048576.0) + '章 `##`、节 `###`，可按 index 的字节偏移定点切）。',
          '2. 取单节：`index.json` 的 `chapters[i].sections_index[j]` 给 `start/end`（UTF-8 字节），'
          '对 `FULL.md` 切一刀即得「某篇第九节」，不必吞整篇。', '',
          '3. 定点核查／引用：读 `index.json`，按 id 取 `md_raw`（纯 ASCII 名，图以链接给出）；'
@@ -111,7 +112,7 @@ lines = ['# 润泽说 道可道之孙子兵法', '',
          '- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。',
          '- 故事图是 HTML：给读者看必须用 `story`（Pages）；把 `story_raw_html` 贴进渲染器只会得到源码。', '',
          '## 授权与签名', '',
-         '- APK 长期沿用 debug 证书（SHA-256 `920f4efa…`），不做正式 release 证书；'
+         '- APK 长期沿用 debug 证书（SHA-256 `25bfd298…`），不做正式 release 证书；'
          '代价是保留 `.debug.keystore` 即可覆盖升级，keystore 丢失则同包名无法直升。', '',
          '## 入口', '',
          '- 合卷：%sbook/FULL.md' % RAW,
