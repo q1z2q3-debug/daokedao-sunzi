@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军形 · 胜于易胜</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">不打赢仗，打易胜之仗；易胜是造出来的，不是碰上的。</text>
+
+  <text x="44" y="152" font-size="12" fill="#9A4B2A" letter-spacing="2">三种胜</text>
+  <g font-size="12.5">
+    <rect x="44" y="164" width="672" height="46" fill="none" stroke="#EDE6DA"/>
+    <text x="58" y="183" fill="#7C6D5C">一　众人所知之胜</text>
+    <text x="58" y="201" fill="#7C6D5C">举秋毫不为多力，见日月不为明目——本来如此，不算本事</text>
+
+    <rect x="44" y="214" width="672" height="46" fill="none" stroke="#EDE6DA"/>
+    <text x="58" y="233" fill="#7C6D5C">二　天下曰善之胜</text>
+    <text x="58" y="251" fill="#7C6D5C">险中取胜，九分天幸；可称不可法，故亦非善之善</text>
+
+    <rect x="44" y="264" width="672" height="46" fill="none" stroke="#9A4B2A"/>
+    <text x="58" y="283" fill="#9A4B2A">三　胜于易胜</text>
+    <text x="58" y="301" fill="#3A322A">敌势已败、措置已定，胜只是收取——故无智名、无勇功</text>
+  </g>
+
+  <text x="44" y="336" font-size="12" fill="#9A4B2A" letter-spacing="2">不忒 · 可复现</text>
+  <text x="44" y="360" font-size="12.5" fill="#3A322A">「不忒」者不差失：同一套措置，换人、换地仍能再成，方为真本事。</text>
+  <text x="44" y="382" font-size="12.5" fill="#3A322A">偶胜不可复，只可入传奇；可复之胜，方可托付。</text>
+  <text x="44" y="406" font-size="12.5" fill="#7C6D5C">界：胜已败者，非挑软的打；是造势使敌变软，再取之。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="16.5" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">胜于易胜，故无智名、无勇功。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">其所措必胜，胜已败者也。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ015</text>
+</svg>

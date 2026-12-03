@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md … SZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-sunzi/book.html
-- 版本：v0.1.13；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.14；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -54,6 +54,7 @@
 - SZ012 谋攻·十围五攻— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ012.md
 - SZ013 谋攻·知胜有五— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ013.md
 
-### 形篇（1 章）
+### 形篇（2 章）
 
 - SZ014 形·先为不可胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ014.md
+- SZ015 形·守与攻— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ015.md
