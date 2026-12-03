@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">九地之法：一句一格</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="120" font-size="13" fill="#7C6D5C">法不可易：散地之法用于重地，必败。</text>
+
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="146">散地 <tspan fill="#9A4B2A">无战</tspan></text><text x="160" y="146">轻地 <tspan fill="#9A4B2A">无止</tspan></text><text x="276" y="146">争地 <tspan fill="#9A4B2A">无攻</tspan></text>
+    <text x="392" y="146">交地 <tspan fill="#9A4B2A">无绝</tspan></text><text x="508" y="146">衢地 <tspan fill="#9A4B2A">合交</tspan></text><text x="624" y="146">重地 <tspan fill="#9A4B2A">掠</tspan></text>
+
+    <text x="44" y="172">圮地 <tspan fill="#9A4B2A">行</tspan></text><text x="160" y="172">围地 <tspan fill="#9A4B2A">谋</tspan></text><text x="276" y="172">死地 <tspan fill="#9A4B2A">战</tspan></text>
+  </g>
+
+  <line x1="44" y1="190" x2="716" y2="190" stroke="#DCD5C8"/>
+  <text x="44" y="214" font-size="12" fill="#9A4B2A" letter-spacing="2">四不相 —— 分而后击</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="238">前后不相及　　众寡不相恃　　贵贱不相救　　上下不相收</text>
+    <text x="44" y="260">卒离而不集　　兵合而不齐</text>
+  </g>
+
+  <text x="44" y="290" font-size="12" fill="#9A4B2A" letter-spacing="2">一闸 · 一夺</text>
+  <text x="44" y="314" font-size="13" fill="#3A322A">合于利而动，不合于利而止 —— 动之前须有一句「利在何处」。</text>
+  <text x="44" y="338" font-size="13" fill="#3A322A">敌众整而将来 —— 先夺其所爱，则听矣。</text>
+  <text x="44" y="360" font-size="11.5" fill="#8A7E6D">所爱：粮、援、险、将；夺其一，不致打服，而使其不得不听。</text>
+
+  <text x="44" y="388" font-size="11.5" fill="#8A7E6D">史证：官渡相持，袁绍之「所爱」在乌巢；曹操五千人夜衔枚、打袁旗、抱束薪，</text>
+  <text x="44" y="408" font-size="11.5" fill="#8A7E6D">一火焚其积谷，绍众遂溃——众虽众，心已散。</text>
+
+  <line x1="44" y1="428" x2="716" y2="428" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="458" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">合于利而动，不合于利而止。</text>
+  <text x="380" y="484" font-size="12" fill="#7C6D5C" text-anchor="middle">一句在闸门前，一句在敌之要害上。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ050</text>
+</svg>
