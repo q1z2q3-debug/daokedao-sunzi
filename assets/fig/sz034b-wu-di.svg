@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">九变 · 五地：五种处境，五种动作</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">五法皆非「怎么打」，而是「怎么处置处境」；法错则力废。</text>
+
+  <g font-size="12.5">
+    <text x="44" y="158" fill="#9A4B2A">圮地</text><text x="112" y="158" fill="#3A322A">无舍</text><text x="170" y="158" fill="#7C6D5C">地毁无依，一夜可困全军</text>
+    <text x="44" y="184" fill="#9A4B2A">衢地</text><text x="112" y="184" fill="#3A322A">合交</text><text x="170" y="184" fill="#7C6D5C">四通之地，先结三方</text>
+    <text x="44" y="210" fill="#9A4B2A">绝地</text><text x="112" y="210" fill="#3A322A">无留</text><text x="170" y="210" fill="#7C6D5C">无泉无薪无路，速去</text>
+    <text x="44" y="236" fill="#9A4B2A">围地</text><text x="112" y="236" fill="#3A322A">则谋</text><text x="170" y="236" fill="#7C6D5C">入隘归远，尚有隙，用巧</text>
+    <text x="44" y="262" fill="#9A4B2A">死地</text><text x="112" y="262" fill="#3A322A">则战</text><text x="170" y="262" fill="#7C6D5C">退无可退，一战而定</text>
+  </g>
+
+  <line x1="44" y1="284" x2="716" y2="284" stroke="#DCD5C8"/>
+  <text x="44" y="308" font-size="12" fill="#9A4B2A" letter-spacing="2">动作之分</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="332">避：无舍、无留</text>
+    <text x="240" y="332">结：合交</text>
+    <text x="360" y="332">变：谋、战</text>
+  </g>
+  <text x="44" y="356" font-size="12" fill="#7C6D5C">避地是为了保存，不是为了赶路；速去不等于不战。</text>
+
+  <text x="44" y="386" font-size="12" fill="#9A4B2A" letter-spacing="2">五问辨地</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="410">一　有依否　二　四通否　三　有泉薪路否　四　进退受限否　五　退无可退否</text>
+  </g>
+
+  <text x="44" y="434" font-size="12" fill="#7C6D5C">史证：班超三十六人处鄯善，退路千里，遂夜火匈奴营——死地则战。</text>
+
+  <line x1="44" y1="450" x2="716" y2="450" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="476" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">围地则谋，死地则战。</text>
+  <text x="380" y="500" font-size="12" fill="#7C6D5C" text-anchor="middle">真正的勇，是不入死地。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ034</text>
+</svg>
