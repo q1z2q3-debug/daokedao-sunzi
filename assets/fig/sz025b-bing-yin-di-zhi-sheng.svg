@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">虚实 · 兵因敌而制胜</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">势无常，法有常；法常而势变，故能久。</text>
+
+  <rect x="44" y="146" width="300" height="104" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="170" font-size="13" fill="#3A322A" letter-spacing="1">水之形</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="60" y="194">避高而趋下</text>
+    <text x="60" y="216">因地而制流</text>
+    <text x="60" y="238">无常形</text>
+  </g>
+
+  <rect x="416" y="146" width="300" height="104" fill="none" stroke="#9A4B2A"/>
+  <text x="432" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">兵之形</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="432" y="194">避实而击虚</text>
+    <text x="432" y="216">因敌而制胜</text>
+    <text x="432" y="238">无常势</text>
+  </g>
+
+  <text x="380" y="200" font-size="15" fill="#9A4B2A" text-anchor="middle">→</text>
+
+  <text x="44" y="272" font-size="12" fill="#9A4B2A" letter-spacing="2">变有据：因敌四问</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="292">一　敌之实何在　　　二　敌之虚何在</text>
+    <text x="44" y="314">三　敌之变向何处　　四　我随之，还是先之</text>
+  </g>
+  <text x="44" y="340" font-size="12" fill="#7C6D5C">顺者就其下，择者就其隙；顺而不择则漫，择而不顺则逆。</text>
+
+  <text x="44" y="366" font-size="12" fill="#9A4B2A" letter-spacing="2">无常态：周期之证</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="388">五行无常胜　　金木水火土，旺极则反</text>
+    <text x="44" y="410">四时无常位　　春夏秋冬，代序而不居</text>
+  </g>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="392" y="388">日有短长　　昼夜之数，随岁而移</text>
+    <text x="392" y="410">月有死生　　盈亏之变，一朔一望</text>
+  </g>
+  <text x="44" y="432" font-size="12" fill="#9A4B2A">界：对敌可言变，对客户与伙伴，常态即是信。</text>
+
+  <line x1="44" y1="448" x2="716" y2="454" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">兵因敌而制胜。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ025</text>
+</svg>
