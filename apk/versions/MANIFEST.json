@@ -1,0 +1,19 @@
+{
+  "book": "润泽说 道可道之孙子兵法",
+  "slug": "sunzi",
+  "package": "com.runze.daokedaosunzi",
+  "policy": "只增不删；当前版另附于 Release（releases/tag/apk-v<版本>）",
+  "versions": [
+    {
+      "ver": "0.1.63",
+      "version_code": 163,
+      "file": "daokedao-sunzi-v0.1.63.apk",
+      "bytes": 2478878,
+      "sha256": "d18f4b11c1d3e674178cd71aad8d8a5fb5171f9353db95e65daebe1c23e73770",
+      "signed": "debug keystore（SHA-256 25bfd298a886f1dd837e3e84d9a2a37805e6b5295ce631525b89168ddac38536）",
+      "min_sdk": 21, "target_sdk": 35,
+      "release": "https://github.com/q1z2q3-debug/daokedao-sunzi/releases/tag/apk-v0.1.63",
+      "date": "2026-12-03"
+    }
+  ]
+}
