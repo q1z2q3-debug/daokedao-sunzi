@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md … SZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-sunzi/book.html
-- 版本：v0.1.16；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.17；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -59,4 +59,8 @@
 - SZ014 形·先为不可胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ014.md
 - SZ015 形·胜于易胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ015.md
 - SZ016 形·立于不败之地— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ016.md
-- SZ017 形·胜兵先胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ017.md
+- SZ017 形·度地量胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ017.md
+
+### 势篇（1 章）
+
+- SZ018 势·治众如治寡— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ018.md

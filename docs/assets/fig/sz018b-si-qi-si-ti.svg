@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">兵势 · 治众如治寡</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">四器各解一题；分而能一，众不为累。</text>
+
+  <g font-size="12.5">
+    <text x="44" y="152" font-size="12" fill="#9A4B2A" letter-spacing="2">器</text>
+    <text x="176" y="152" font-size="12" fill="#9A4B2A" letter-spacing="2">解 何 题</text>
+    <text x="380" y="152" font-size="12" fill="#7C6D5C" letter-spacing="2">落 地</text>
+
+    <rect x="44" y="160" width="672" height="52" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="182" fill="#9A4B2A" font-size="13">分数</text>
+    <text x="176" y="182">人多难管</text>
+    <text x="380" y="182">什伍编制、层层有长</text>
+    <text x="380" y="200" font-size="12" fill="#7C6D5C">管得住五，就管得住百万；层级愈密，令愈慢</text>
+
+    <rect x="44" y="212" width="672" height="52" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="234" fill="#9A4B2A" font-size="13">形名</text>
+    <text x="176" y="234">人多难调</text>
+    <text x="380" y="234">旌旗金鼓、信号统一</text>
+    <text x="380" y="252" font-size="12" fill="#7C6D5C">令出于口则乱，见于旗鼓则一；信号多而互异，等于无</text>
+
+    <rect x="44" y="264" width="672" height="52" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="286" fill="#9A4B2A" font-size="13">奇正</text>
+    <text x="176" y="286">受敌不败</text>
+    <text x="380" y="286">一部当敌、一部机动</text>
+    <text x="380" y="304" font-size="12" fill="#7C6D5C">全阵皆正，则只能挡，不能取</text>
+
+    <rect x="44" y="316" width="672" height="52" fill="none" stroke="#9A4B2A"/>
+    <text x="58" y="338" fill="#9A4B2A" font-size="13">虚实</text>
+    <text x="176" y="338">一击而破</text>
+    <text x="380" y="338">每次只选一处、集中十比一</text>
+    <text x="380" y="356" font-size="12" fill="#7C6D5C">全局五比五，局部十比一，如以碫投卵</text>
+  </g>
+
+  <text x="44" y="396" font-size="12.5" fill="#3A322A">治己以「分」，破敌以「合」：分至能一，合于一点。</text>
+  <text x="44" y="420" font-size="12.5" fill="#7C6D5C">小队伍都带不好而谈百万，是纸上之谈。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">治众如治寡，分数是也。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">斗众如斗寡，形名是也。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ018</text>
+</svg>
