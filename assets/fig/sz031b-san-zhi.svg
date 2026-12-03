@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 以治待乱，以静待哗</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">三治同为一事：以我之有备，待彼之无备。</text>
+
+  <text x="44" y="158" font-size="12" fill="#9A4B2A" letter-spacing="2">治心</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="182">以治待乱　　我有序，敌无序</text>
+    <text x="44" y="204">以静待哗　　我不哗，敌自哗</text>
+  </g>
+  <text x="392" y="182" font-size="12" fill="#7C6D5C">静非压制，是心里先有底。</text>
+  <text x="392" y="204" font-size="12" fill="#7C6D5C">夜惊之时，主将的呼吸即是令。</text>
+
+  <text x="44" y="238" font-size="12" fill="#9A4B2A" letter-spacing="2">治力</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="262">以近待远　　我就粮就势，敌远来</text>
+    <text x="44" y="284">以佚待劳　　我轮休，敌疲</text>
+    <text x="44" y="306">以饱待饥　　我储足，敌粮绝</text>
+  </g>
+  <text x="392" y="262" font-size="12" fill="#7C6D5C">三样皆可预置，皆在战前。</text>
+  <text x="392" y="284" font-size="12" fill="#7C6D5C">佚非久怠：佚者，气不散、备不废。</text>
+  <text x="392" y="306" font-size="12" fill="#7C6D5C">史证：昌邑绝粮道，吴楚饥而退。</text>
+
+  <text x="44" y="340" font-size="12" fill="#9A4B2A" letter-spacing="2">治变</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="364">无邀正正之旗　　旗帜整齐，不截</text>
+    <text x="44" y="386">勿击堂堂之陈　　阵形盛大，不攻</text>
+  </g>
+  <text x="392" y="364" font-size="12" fill="#7C6D5C">非畏战，是待其变。</text>
+  <text x="392" y="386" font-size="12" fill="#7C6D5C">未乱而击，是以全部赌偶然。</text>
+
+  <text x="44" y="416" font-size="12" fill="#7C6D5C">四治俱备，方称「治」：气、心、力、变，缺一则他治皆虚。</text>
+  <text x="44" y="438" font-size="12" fill="#9A4B2A">界：治者理其序，非压其人；管制与治，一字之差。</text>
+
+  <line x1="44" y1="456" x2="716" y2="456" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="482" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">以治待乱，以静待哗。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ031</text>
+</svg>
