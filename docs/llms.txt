@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md … SZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-sunzi/book.html
-- 版本：v0.1.6；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.7；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -39,8 +39,9 @@
 - SZ003 计·因利制权— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ003.md
 - SZ004 计·庙算— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ004.md
 
-### 作战篇（3 章）
+### 作战篇（4 章）
 
 - SZ005 作战·日费千金— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ005.md
 - SZ006 作战·拙速— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ006.md
 - SZ007 作战·因粮于敌— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ007.md
+- SZ008 作战·兵贵胜— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ008.md

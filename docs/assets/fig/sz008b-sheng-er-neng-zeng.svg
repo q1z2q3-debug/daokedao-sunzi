@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">作战 · 胜敌而益强</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">战场分胜负，战场之后分损益；胜而不收，胜亦为耗。</text>
+
+  <text x="44" y="154" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 化敌为己的三步</text>
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="166" width="200" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="144" y="188" text-anchor="middle">更 其 旌 旗</text>
+    <text x="144" y="206" font-size="12" fill="#7C6D5C" text-anchor="middle">先解决识别</text>
+    <rect x="280" y="166" width="200" height="50" fill="none" stroke="#E2D9C8"/>
+    <text x="380" y="188" text-anchor="middle">车 杂 而 乘</text>
+    <text x="380" y="206" font-size="12" fill="#7C6D5C" text-anchor="middle">再解决编制</text>
+    <rect x="516" y="166" width="200" height="50" fill="none" stroke="#9A4B2A"/>
+    <text x="616" y="188" text-anchor="middle">卒 善 而 养</text>
+    <text x="616" y="206" font-size="12" fill="#9A4B2A" text-anchor="middle">终解决人心</text>
+  </g>
+  <line x1="244" y1="191" x2="280" y2="191" stroke="#C9BFAC"/>
+  <line x1="480" y1="191" x2="516" y2="191" stroke="#C9BFAC"/>
+
+  <text x="44" y="248" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 两根杠杆，各有其位</text>
+  <g font-size="13" fill="#3A322A">
+    <text x="44" y="274">怒　→　用于「杀」：激其气，对象是敌之军，不含敌之民。</text>
+    <text x="44" y="300">货　→　用于「取」：赏其利，赏「先得者」，不赏事后分利者。</text>
+  </g>
+  <text x="44" y="324" font-size="12.5" fill="#7C6D5C">错位即坏：以怒取利则掠，以货激杀则市。</text>
+
+  <text x="44" y="356" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 胜的三种用法</text>
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="368" width="208" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="396">胜而止　只多一块奖牌</text>
+    <rect x="266" y="368" width="208" height="46" fill="none" stroke="#E2D9C8"/>
+    <text x="280" y="396">胜而耗　得地而养不起</text>
+    <rect x="488" y="368" width="228" height="46" fill="none" stroke="#9A4B2A"/>
+    <text x="502" y="396">胜而增　兵、器、势俱长</text>
+  </g>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="18" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">胜而能增，方为知兵。</text>
+  <text x="380" y="500" font-size="12" fill="#7C6D5C" text-anchor="middle">兵贵胜，不贵久；知兵之将，生民之司命。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ008</text>
+</svg>
