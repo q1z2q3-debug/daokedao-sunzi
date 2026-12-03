@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 兵以诈立：六如</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">同一支兵，六副面孔；只会一样，即为可测。</text>
+
+  <g font-size="12.5">
+    <text x="44" y="158" fill="#9A4B2A">疾如风</text>
+    <text x="150" y="158" fill="#3A322A">快，且有其向</text>
+    <text x="392" y="158" fill="#9A4B2A">不动如山</text>
+    <text x="498" y="158" fill="#3A322A">静，为待其动</text>
+
+    <text x="44" y="186" fill="#9A4B2A">徐如林</text>
+    <text x="150" y="186" fill="#3A322A">缓，而不乱其序</text>
+    <text x="392" y="186" fill="#9A4B2A">难知如阴</text>
+    <text x="498" y="186" fill="#3A322A">藏，不使人测</text>
+
+    <text x="44" y="214" fill="#9A4B2A">侵掠如火</text>
+    <text x="150" y="214" fill="#3A322A">攻，不留余地</text>
+    <text x="392" y="214" fill="#9A4B2A">动如雷震</text>
+    <text x="498" y="214" fill="#3A322A">发，一瞬而定</text>
+  </g>
+
+  <line x1="44" y1="240" x2="716" y2="240" stroke="#DCD5C8"/>
+  <text x="44" y="268" font-size="12" fill="#9A4B2A" letter-spacing="2">动之前：三不知则不行</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="292">不知诸侯之谋　→　不能豫交</text>
+    <text x="44" y="314">不知山林险阻沮泽　→　不能行军</text>
+    <text x="44" y="336">不用乡导　→　不能得地利</text>
+  </g>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="392" y="292">兵以诈立　（只对敌）</text>
+    <text x="392" y="314">以利动　　（有所取值）</text>
+    <text x="392" y="336">以分合为变（散聚由我）</text>
+  </g>
+  <text x="392" y="362" font-size="12" fill="#9A4B2A">悬权而动：不称而发，六如皆莽。</text>
+
+  <text x="44" y="388" font-size="12" fill="#7C6D5C">史证：虎牢二十余日不出，待建德阵久卒饥，玄甲一冲而擒之。</text>
+  <text x="44" y="410" font-size="12" fill="#9A4B2A">界：于敌无形可，于内不透明则六如无一能行。</text>
+
+  <line x1="44" y1="438" x2="716" y2="438" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="466" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">兵以诈立，以利动，以分合为变。</text>
+  <text x="380" y="492" font-size="12" fill="#7C6D5C" text-anchor="middle">其疾如风，其徐如林，侵掠如火，不动如山。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ028</text>
+</svg>
