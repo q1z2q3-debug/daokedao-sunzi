@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md … SZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-sunzi/book.html
-- 版本：v0.1.37；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.38；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -92,7 +92,8 @@
 - SZ035 九变·五不— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ035.md
 - SZ036 九变·杂于利害— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ036.md
 
-### 行军篇（2 章）
+### 行军篇（3 章）
 
 - SZ037 行军·处军山水— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ037.md
-- SZ038 行军·斥泽平陆— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ038.md
+- SZ038 行军·处军斥泽平陆— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ038.md
+- SZ039 行军·养生处实— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ039.md

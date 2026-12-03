@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.37",
- "count": 38,
+ "version": "0.1.38",
+ "count": 39,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 351305,
- "section_total": 532,
+ "full_bytes": 360110,
+ "section_total": 546,
  "sections": [
   "章旨",
   "原文",
@@ -33,7 +33,7 @@
   "虚实篇": 5,
   "军争篇": 7,
   "九变篇": 3,
-  "行军篇": 2
+  "行军篇": 3
  },
  "chapters": [
   {
@@ -4075,7 +4075,7 @@
    "pian": "行军篇",
    "pian_no": 9,
    "zhang_no": 2,
-   "title": "行军·斥泽平陆",
+   "title": "行军·处军斥泽平陆",
    "section_count": 14,
    "题目": "四军之利，先去其害。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ038.md",
@@ -4090,91 +4090,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 343361,
-   "full_end": 351305,
+   "full_end": 351311,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 343394,
-     "end": 343622
+     "start": 343400,
+     "end": 343628
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 343622,
-     "end": 343876
+     "start": 343628,
+     "end": 343882
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 343876,
-     "end": 344644
+     "start": 343882,
+     "end": 344650
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 344644,
-     "end": 345302
+     "start": 344650,
+     "end": 345308
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 345302,
-     "end": 345640
+     "start": 345308,
+     "end": 345646
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 345640,
-     "end": 346293
+     "start": 345646,
+     "end": 346299
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 346293,
-     "end": 346763
+     "start": 346299,
+     "end": 346769
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 346763,
-     "end": 347756
+     "start": 346769,
+     "end": 347762
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 347756,
-     "end": 348205
+     "start": 347762,
+     "end": 348211
     },
     {
      "no": "十、时代之问",
      "title": "十、时代之问",
-     "start": 348205,
-     "end": 348517
+     "start": 348211,
+     "end": 348523
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 348517,
-     "end": 349054
+     "start": 348523,
+     "end": 349060
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 349054,
-     "end": 349614
+     "start": 349060,
+     "end": 349620
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 349614,
-     "end": 350162
+     "start": 349620,
+     "end": 350168
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 350162,
-     "end": 351305
+     "start": 350168,
+     "end": 351311
+    }
+   ]
+  },
+  {
+   "id": "SZ039",
+   "slug": "sz039",
+   "pian": "行军篇",
+   "pian_no": 9,
+   "zhang_no": 3,
+   "title": "行军·养生处实",
+   "section_count": 14,
+   "题目": "见外知内。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ039.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ039.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz039.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz039.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz039a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz039a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz039b-xiang-di-shang.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz039b-xiang-di-shang.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 351311,
+   "full_end": 360110,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 351344,
+     "end": 351572
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 351572,
+     "end": 352084
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 352084,
+     "end": 353325
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 353325,
+     "end": 354091
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 354091,
+     "end": 354642
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 354642,
+     "end": 355298
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 355298,
+     "end": 355681
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 355681,
+     "end": 356470
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 356470,
+     "end": 356880
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 356880,
+     "end": 357177
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 357177,
+     "end": 357708
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 357708,
+     "end": 358250
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 358250,
+     "end": 358716
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 358716,
+     "end": 360110
     }
    ]
   }
