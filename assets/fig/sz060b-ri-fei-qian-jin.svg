@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">日费千金与先知</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">此篇以账立论，不以巧立论。</text>
+
+  <text x="44" y="144" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 账</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="166">兴师十万　·　出征千里　·　日费千金</text>
+    <text x="44" y="186">内外骚动，怠于道路，不得操事者，七十万家</text>
+    <text x="44" y="206">相守数年，以争一日之胜</text>
+  </g>
+  <text x="44" y="226" font-size="11" fill="#8A7E6D">数年在国，一日在阵——胜负之费，从来不在战场。</text>
+
+  <rect x="44" y="240" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="260" font-size="11.5" fill="#9A4B2A">吝：爱爵禄百金</text>
+  <text x="58" y="280" font-size="11.5" fill="#3A322A">省的是小钱，费的是人命</text>
+  <text x="58" y="298" font-size="11" fill="#8A7E6D">故曰：不仁之至</text>
+
+  <rect x="396" y="240" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="260" font-size="11.5" fill="#9A4B2A">不吝：千金买一间</text>
+  <text x="410" y="280" font-size="11.5" fill="#3A322A">秦行千金于赵，换一国之将</text>
+  <text x="410" y="298" font-size="11" fill="#8A7E6D">长平之枢，正在此一金</text>
+
+  <text x="44" y="334" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 知：四不可，一必</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="356">不可取于鬼神　·　不可象于事　·　不可验于度</text>
+    <text x="44" y="376">必取于人——知敌之情者也</text>
+  </g>
+  <text x="44" y="395" font-size="11" fill="#8A7E6D">先知不是预知，是先得；得之于人，非得之于天。</text>
+
+  <rect x="44" y="410" width="672" height="34" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="432" font-size="11.5" fill="#3A322A">史证　长平：廉颇坚壁三年，秦以千金反间，赵括代之，四十余万降而尽坑。</text>
+
+  <line x1="44" y1="456" x2="716" y2="456" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="480" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">先知者，必取于人。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">吝知者不仁，费知者不败。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ060</text>
+</svg>
