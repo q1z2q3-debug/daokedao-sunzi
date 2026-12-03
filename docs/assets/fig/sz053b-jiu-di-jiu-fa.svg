@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">九地九法：一地一格</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">名先定，法后取；错一格，全篇废。</text>
+
+  <line x1="44" y1="132" x2="716" y2="132" stroke="#DCD5C8" stroke-width="0.6"/>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="152">散地 · 一其志</text><text x="230" y="152" fill="#8A7E6D">人自念家，先定不可退者</text>
+    <text x="44" y="174">轻地 · 使之属</text><text x="230" y="174" fill="#8A7E6D">营垒相连，不得独归</text>
+    <text x="44" y="196">争地 · 趋其后</text><text x="230" y="196" fill="#8A7E6D">争先后一步，非争勇</text>
+    <text x="44" y="218">交地 · 谨其守</text><text x="230" y="218" fill="#8A7E6D">守而不出，勿使中断</text>
+    <text x="44" y="240">衢地 · 固其结</text><text x="230" y="240" fill="#8A7E6D">得盟则四通皆路</text>
+    <text x="44" y="262">重地 · 继其食</text><text x="230" y="262" fill="#8A7E6D">粮不断，深乃可久</text>
+    <text x="44" y="284">圮地 · 进其途</text><text x="230" y="284" fill="#8A7E6D">疾行不留，勿恋</text>
+    <text x="44" y="306">围地 · 塞其阙</text><text x="230" y="306" fill="#8A7E6D">塞缺示守，一线即守</text>
+    <text x="44" y="328">死地 · 示之不活</text><text x="230" y="328" fill="#8A7E6D">断其犹疑，断其活路之念</text>
+  </g>
+  <line x1="44" y1="342" x2="716" y2="342" stroke="#DCD5C8" stroke-width="0.6"/>
+
+  <text x="44" y="366" font-size="12" fill="#9A4B2A" letter-spacing="2">兵之情：三句</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="388">围则御　·　有墙可守则守，不与野战</text>
+    <text x="44" y="408">不得已则斗　·　退路一断，一投即决</text>
+    <text x="44" y="428">过则从　·　入深无归，众自相合</text>
+  </g>
+  <text x="44" y="446" font-size="11" fill="#8A7E6D">法只是引，情本自在——故九法无一句是造人心。</text>
+
+  <line x1="44" y1="458" x2="716" y2="458" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="482" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">散地一其志，死地示之不活。</text>
+  <text x="380" y="503" font-size="12" fill="#7C6D5C" text-anchor="middle">法不虚设，一法只解一困。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ053</text>
+</svg>
