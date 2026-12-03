@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.60",
- "count": 61,
+ "version": "0.1.61",
+ "count": 62,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 537312,
- "section_total": 854,
+ "full_bytes": 544525,
+ "section_total": 868,
  "sections": [
   "章旨",
   "原文",
@@ -37,7 +37,7 @@
   "地形篇": 5,
   "九地篇": 8,
   "火攻篇": 3,
-  "用间篇": 2
+  "用间篇": 3
  },
  "chapters": [
   {
@@ -6586,7 +6586,7 @@
    "pian": "用间篇",
    "pian_no": 13,
    "zhang_no": 2,
-   "title": "用间·五间之事",
+   "title": "用间·五间",
    "section_count": 14,
    "题目": "五间是一张网。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ061.md",
@@ -6601,91 +6601,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 530084,
-   "full_end": 537312,
+   "full_end": 537306,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 530117,
-     "end": 530435
+     "start": 530111,
+     "end": 530429
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 530435,
-     "end": 530797
+     "start": 530429,
+     "end": 530791
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 530797,
-     "end": 531321
+     "start": 530791,
+     "end": 531315
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 531321,
-     "end": 531840
+     "start": 531315,
+     "end": 531834
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 531840,
-     "end": 532196
+     "start": 531834,
+     "end": 532190
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 532196,
-     "end": 532810
+     "start": 532190,
+     "end": 532804
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 532810,
-     "end": 533247
+     "start": 532804,
+     "end": 533241
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 533247,
-     "end": 534073
+     "start": 533241,
+     "end": 534067
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 534073,
-     "end": 534440
+     "start": 534067,
+     "end": 534434
     },
     {
      "no": "十、时代之问",
      "title": "十、时代之问",
-     "start": 534440,
-     "end": 534721
+     "start": 534434,
+     "end": 534715
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 534721,
-     "end": 535320
+     "start": 534715,
+     "end": 535314
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 535320,
-     "end": 535823
+     "start": 535314,
+     "end": 535817
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 535823,
-     "end": 536360
+     "start": 535817,
+     "end": 536354
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 536360,
-     "end": 537312
+     "start": 536354,
+     "end": 537306
+    }
+   ]
+  },
+  {
+   "id": "SZ062",
+   "slug": "sz062",
+   "pian": "用间篇",
+   "pian_no": 13,
+   "zhang_no": 3,
+   "title": "用间·莫亲于间",
+   "section_count": 14,
+   "题目": "密之所以为密。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ062.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ062.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz062.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz062.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz062a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz062a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz062b-mo-qin-yu-jian.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz062b-mo-qin-yu-jian.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 537306,
+   "full_end": 544525,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 537339,
+     "end": 537627
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 537627,
+     "end": 537884
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 537884,
+     "end": 538399
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 538399,
+     "end": 538914
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 538914,
+     "end": 539264
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 539264,
+     "end": 539830
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 539830,
+     "end": 540270
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 540270,
+     "end": 541054
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 541054,
+     "end": 541412
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 541412,
+     "end": 541666
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 541666,
+     "end": 542310
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 542310,
+     "end": 542882
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 542882,
+     "end": 543291
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 543291,
+     "end": 544525
     }
    ]
   }
