@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">必索敌间：一枢活四间</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">「我知道」——说得出名字，才算知道。</text>
+
+  <text x="44" y="144" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 五名：知到可执行</text>
+  <rect x="44" y="154" width="672" height="42" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="178" font-size="11.5" fill="#3A322A">守将　·　左右　·　谒者　·　门者　·　舍人　—— 五人具名，事乃可动</text>
+
+  <text x="44" y="220" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 一枢：反间</text>
+  <rect x="44" y="230" width="672" height="44" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="258" font-size="11.5" fill="#3A322A">必索敌间之来间我者，因而利之，导而舍之 → 反间可得而用</text>
+
+  <g font-size="11.5" fill="#3A322A">
+    <text x="70" y="300">因是而知之 → 乡间、内间可得而使</text>
+    <text x="70" y="322">因是而知之 → 死间之诳事，可使告敌</text>
+    <text x="70" y="344">因是而知之 → 生间可使如期而返</text>
+  </g>
+  <text x="44" y="364" font-size="11" fill="#8A7E6D">枢者非全部：反间不活，则四间俱滞；反间一厚，则四间俱活。</text>
+
+  <rect x="44" y="380" width="672" height="34" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="402" font-size="11.5" fill="#3A322A">史证　种世衡遗野利枣与画龟，僧王嵩拷而不改口，元昊遂杀其二将。</text>
+
+  <text x="44" y="430" font-size="11" fill="#8A7E6D">界　古为军情可言姓名，今有法律与隐私之限：取其「知到细处」，不取其「探人私事」。</text>
+
+  <line x1="44" y1="448" x2="716" y2="448" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">知之必在于反间，故反间不可不厚。</text>
+  <text x="380" y="497" font-size="12" fill="#7C6D5C" text-anchor="middle">厚者，非予其人，是予其事。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ063</text>
+</svg>
