@@ -1,10 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
-<defs><radialGradient id="pg" cx="0.40" cy="0.34" r="0.80">
-<stop offset="0" stop-color="#FCFAF5"/><stop offset="0.60" stop-color="#F7F4EE"/><stop offset="1" stop-color="#EDE6D8"/>
-</radialGradient></defs><rect width="1024" height="1024" fill="url(#pg)"/>
-<circle cx="512" cy="512" r="462" fill="none" stroke="#9A4B2A" stroke-width="6" opacity="0.5"/>
-<circle cx="512" cy="512" r="438" fill="none" stroke="#9A4B2A" stroke-width="2" opacity="0.42"/>
+<defs><radialGradient id="pg" cx="0.40" cy="0.34" r="0.82">
+<stop offset="0" stop-color="#FCFAF5"/><stop offset="0.62" stop-color="#F7F4EE"/><stop offset="1" stop-color="#EFE7D9"/>
+</radialGradient></defs>
+<rect width="1024" height="1024" fill="url(#pg)"/>
+<circle cx="512" cy="512" r="466" fill="none" stroke="#9A4B2A" stroke-width="5" opacity="0.45"/>
+<circle cx="512" cy="512" r="440" fill="none" stroke="#9A4B2A" stroke-width="1.6" opacity="0.34"/>
 <rect x="286" y="286" width="452" height="452" rx="12" fill="#9A4B2A"/>
-<rect x="303" y="303" width="418" height="418" rx="7" fill="none" stroke="#F7F4EE" stroke-width="4" opacity="0.55"/>
-<text x="512" y="607" text-anchor="middle" font-family="Noto Serif CJK SC" font-size="330" font-weight="700" fill="#F7F4EE" stroke="#F7F4EE" stroke-width="7" paint-order="stroke">武</text>
+<rect x="304" y="304" width="416" height="416" rx="6" fill="none" stroke="#F7F4EE" stroke-width="2.4" opacity="0.62"/>
+<g transform="translate(379.57,622.41) scale(0.26545,-0.26545)"><path d="M131 726 139 697H521C535 697 546 702 549 713C507 752 437 808 437 808L374 726ZM731 804 724 798C758 768 799 717 812 670C821 664 831 661 839 659L775 580H690C686 652 685 726 687 801C712 805 721 817 722 829L565 845C565 753 567 665 573 580H36L44 551H575C594 314 647 113 789 -28C831 -69 911 -114 960 -71C977 -54 973 -20 939 41L962 211L951 213C933 170 907 117 891 91C881 73 875 73 861 87C748 187 705 357 691 551H939C954 551 965 556 968 567C930 600 870 644 851 658C927 658 954 801 731 804ZM28 43 95 -88C106 -85 117 -76 123 -64C363 11 522 68 629 114L627 127L419 96V296H576C590 296 600 301 603 312C567 349 504 406 504 406L450 325H419V491C442 494 450 503 451 516L307 529V80L229 69V394C251 398 257 406 259 418L126 430V55Z" fill="#F7F4EE"/></g>
 </svg>
