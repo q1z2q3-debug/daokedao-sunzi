@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">军争 · 四勿：地形与敌情</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">四戒皆「不争其所长」；不争，不等于不打。</text>
+
+  <text x="44" y="160" font-size="12" fill="#9A4B2A" letter-spacing="2">地形之二勿</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="184">高陵勿向　　不仰攻；断其水、粮、路</text>
+    <text x="44" y="206">背丘勿逆　　不迎下坡之势；待其势尽</text>
+  </g>
+  <g font-size="12" fill="#7C6D5C">
+    <text x="392" y="184">仰攻者以短试长，其败在势。</text>
+    <text x="392" y="206">史证：张郃不仰街亭之山，绝其汲道。</text>
+  </g>
+
+  <text x="44" y="240" font-size="12" fill="#9A4B2A" letter-spacing="2">敌情之二勿</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="264">佯北勿从　　退有序、旗不乱，多为诱</text>
+    <text x="44" y="286">锐卒勿攻　　不碰其最锐；击其虚、待其惰</text>
+  </g>
+  <g font-size="12" fill="#7C6D5C">
+    <text x="392" y="264">辨佯北三看：旗乱否、行伍乱否、弃物多否。</text>
+    <text x="392" y="286">史证：长平，赵括从佯北而全军尽没。</text>
+  </g>
+
+  <text x="44" y="322" font-size="12" fill="#9A4B2A" letter-spacing="2">四勿四问</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="346">一　我是否在仰攻？　　二　我是否在迎下坡？</text>
+    <text x="44" y="368">三　我追的退有序否？　四　我碰的是否其最锐？</text>
+  </g>
+  <text x="44" y="396" font-size="12" fill="#7C6D5C">勿向可转为断水；勿逆可转为待尽；勿从可转为先察；勿攻可转为击虚。</text>
+  <text x="44" y="418" font-size="12" fill="#7C6D5C">四戒非禁令，是换法的提示。</text>
+  <text x="44" y="440" font-size="12" fill="#9A4B2A">界：绕开而不达目的，是逃；不追其真败，是失功。</text>
+
+  <line x1="44" y1="458" x2="716" y2="458" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="482" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">不争其所长。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ032</text>
+</svg>
