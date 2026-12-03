@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">常山之蛇：联生于同舟</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">三军之难，不在不能战，而在不能联。</text>
+
+  <text x="44" y="145" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 喻：率然</text>
+  <rect x="44" y="155" width="672" height="60" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="176" font-size="11.5" fill="#3A322A">击其首则尾至　·　击其尾则首至　·　击其中则首尾俱至</text>
+  <text x="58" y="198" font-size="11" fill="#8A7E6D">一处受击，三处皆应——非阵法奇，是位分明而救成本能。</text>
+
+  <text x="44" y="238" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 证：同舟</text>
+  <text x="44" y="260" font-size="11.5" fill="#3A322A">吴人与越人相恶，同舟而济，遇风，其相救也如左右手。</text>
+  <text x="44" y="279" font-size="11" fill="#8A7E6D">仇可忘于同舟：忘的不是怨，是「同在一舟」此一实事。</text>
+
+  <text x="44" y="308" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 反：方马埋轮</text>
+  <text x="44" y="330" font-size="11.5" fill="#3A322A">方马埋轮，未足恃也——捆得住马，捆不住心。</text>
+  <text x="44" y="349" font-size="11" fill="#8A7E6D">约束愈密，离心愈显；故不可以绳代政。</text>
+
+  <rect x="44" y="364" width="320" height="62" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="384" font-size="11.5" fill="#9A4B2A">齐勇若一，政之道也</text>
+  <text x="58" y="404" font-size="11.5" fill="#3A322A">编制、训练、赏罚——政齐而后勇齐</text>
+  <rect x="396" y="364" width="320" height="62" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="384" font-size="11.5" fill="#9A4B2A">刚柔皆得，地之理也</text>
+  <text x="410" y="404" font-size="11.5" fill="#3A322A">形随地形而变，联不随形而变</text>
+
+  <text x="44" y="447" font-size="11" fill="#8A7E6D">史证　戚继光鸳鸯阵十一人一队，牌、筅、枪、钯长短相卫；台州九战九捷，入闽改三阵而相救不改。</text>
+
+  <line x1="44" y1="458" x2="716" y2="458" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="482" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">方马埋轮，未足恃也。</text>
+  <text x="380" y="504" font-size="12" fill="#7C6D5C" text-anchor="middle">束之不如联之；一人之势，造而后成。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ055</text>
+</svg>
