@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图　·　全书之终</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">上智为间：所恃者何</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">前四章之间取情，此章之间取国。</text>
+
+  <rect x="44" y="132" width="320" height="66" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="154" font-size="11.5" fill="#9A4B2A">伊挚在夏</text>
+  <text x="58" y="172" font-size="11" fill="#3A322A">仕其朝，观其政，知其亡</text>
+  <text x="58" y="189" font-size="10.5" fill="#8A7E6D">鸣条之役，二十年之「在」</text>
+
+  <rect x="396" y="132" width="320" height="66" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="154" font-size="11.5" fill="#9A4B2A">吕牙在殷</text>
+  <text x="410" y="172" font-size="11" fill="#3A322A">事其君，见其暴，知其可伐</text>
+  <text x="410" y="189" font-size="10.5" fill="#8A7E6D">牧野一战，数十年之「知」</text>
+
+  <text x="44" y="216" font-size="11.5" fill="#3A322A">能以上智为间者，必成大功；此兵之要，三军之所恃而动也。</text>
+  <text x="44" y="235" font-size="10.5" fill="#8A7E6D">「在」是仕、是去就——非潜入，非探私；此为古法之界，亦今法之界。</text>
+
+  <line x1="44" y1="248" x2="716" y2="248" stroke="#DCD5C8" stroke-width="0.6"/>
+  <text x="44" y="268" font-size="12" fill="#9A4B2A" letter-spacing="2">十三篇总断：知、势、变、全</text>
+
+  <g font-size="11" fill="#3A322A">
+    <text x="44" y="290">计 · 作战 · 谋攻　→　知在庙算，全在谋攻（全国为上）</text>
+    <text x="44" y="310">形 · 势　　　　　→　势：求之于势，不责于人</text>
+    <text x="44" y="330">虚实 · 军争 · 九变 · 九地　→　变：因敌变化而取胜</text>
+    <text x="44" y="350">行军 · 地形 · 火攻 · 用间　→　知：先知者，必取于人</text>
+  </g>
+  <text x="44" y="370" font-size="10.5" fill="#8A7E6D">十二篇言「如何动」，末一篇言「何所恃」。无恃而动，是妄动。</text>
+
+  <rect x="44" y="384" width="672" height="34" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="406" font-size="11" fill="#3A322A">六十四章终：十三篇，六十四章，百二十八图，八百九十六节——归一于一句：知为首，全为归。</text>
+
+  <line x1="44" y1="436" x2="716" y2="436" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="462" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">此兵之要，三军之所恃而动也。</text>
+  <text x="380" y="486" font-size="12" fill="#7C6D5C" text-anchor="middle">知为首，全为归；十三篇毕。</text>
+  <text x="716" y="512" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ064 · 终</text>
+</svg>
