@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">虚实 · 致人而不致于人</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">兵家之分不在强弱，在主客：主者定时空，客者应时空。</text>
+
+  <rect x="44" y="146" width="300" height="108" fill="none" stroke="#9A4B2A"/>
+  <text x="60" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">主 · 先处者佚</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="194">先到：占地利、布阵、定规矩</text>
+    <text x="60" y="216">以利诱之、以害阻之</text>
+    <text x="60" y="238">攻其所必救，乖其所之</text>
+  </g>
+
+  <rect x="416" y="146" width="300" height="108" fill="none" stroke="#E2D9C8"/>
+  <text x="432" y="170" font-size="13" fill="#3A322A" letter-spacing="1">客 · 后趋者劳</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="432" y="194">后到：一路赶、到了即战</text>
+    <text x="432" y="216">佚能被劳、饱能被饥</text>
+    <text x="432" y="238">受人调度，处处被动</text>
+  </g>
+
+  <text x="380" y="200" font-size="14" fill="#9A4B2A" text-anchor="middle">→</text>
+
+  <text x="44" y="274" font-size="12" fill="#9A4B2A" letter-spacing="2">四致之术：动敌之心，不动敌之身</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="298">一　利之　　　使敌自至：见利而来</text>
+    <text x="44" y="320">二　害之　　　使敌不得至：见害而止</text>
+    <text x="44" y="342">三　劳饥动　　佚者使之疲，饱者使之饥，安者使之动</text>
+    <text x="44" y="364">四　必救乖之　攻其必救，敌不得不战；乖其所之，敌不得与我战</text>
+  </g>
+
+  <text x="44" y="392" font-size="12" fill="#7C6D5C">行千里而不劳者，行于无人之地——选路之能，胜于行军之速。</text>
+  <text x="44" y="414" font-size="12" fill="#7C6D5C">善攻者，敌不知其所守；善守者，敌不知其所攻：隐于常形。</text>
+  <text x="44" y="436" font-size="12" fill="#9A4B2A">界：以为敌司命者，其形亦最易为人所司命——故须常自隐。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">致人而不致于人。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ022</text>
+</svg>
