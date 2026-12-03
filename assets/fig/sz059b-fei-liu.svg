@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">费留与三不</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">胜而不修，胜即负债。</text>
+
+  <rect x="44" y="132" width="320" height="66" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="152" font-size="11.5" fill="#9A4B2A">费留：胜而负债</text>
+  <text x="58" y="172" font-size="11.5" fill="#3A322A">费，耗也；留，久也</text>
+  <text x="58" y="190" font-size="11" fill="#8A7E6D">人不修其功，地不守其胜</text>
+
+  <rect x="396" y="132" width="320" height="66" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="152" font-size="11.5" fill="#9A4B2A">修正：明主虑、良将修</text>
+  <text x="410" y="172" font-size="11.5" fill="#3A322A">虑在未战，修在既胜</text>
+  <text x="410" y="190" font-size="11" fill="#8A7E6D">一虑一修，皆非他人代</text>
+
+  <text x="44" y="224" font-size="12" fill="#9A4B2A" letter-spacing="2">三道门：过门才动</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="246">非利不动　·　起兵：无实利则不起</text>
+    <text x="44" y="266">非得不用　·　用众：无所得则不用</text>
+    <text x="44" y="286">非危不战　·　开战：非危迫则不战</text>
+  </g>
+
+  <text x="44" y="316" font-size="12" fill="#9A4B2A" letter-spacing="2">心门：先过此关</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="338">主不可以怒而兴师　·　举国为一人之怒，最贵</text>
+    <text x="44" y="358">将不可以愠而致战　·　一军为一言之愤，最险</text>
+  </g>
+  <text x="44" y="376" font-size="11" fill="#8A7E6D">三不辨利，心门辨「谁在动」——欲动者先自问：是利在动，还是气在动？</text>
+
+  <rect x="44" y="390" width="672" height="34" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="412" font-size="11.5" fill="#3A322A">史证　隋三征高丽：三十万五千出萨水，还者二千七百；资储巨万，荡尽无余。</text>
+
+  <line x1="44" y1="440" x2="716" y2="440" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="466" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">合于利而动，不合于利而止。</text>
+  <text x="380" y="490" font-size="12" fill="#7C6D5C" text-anchor="middle">怒可复喜，亡国不可复存；死者不可复生。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ059</text>
+</svg>

@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.57",
- "count": 58,
+ "version": "0.1.58",
+ "count": 59,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 513377,
- "section_total": 812,
+ "full_bytes": 521656,
+ "section_total": 826,
  "sections": [
   "章旨",
   "原文",
@@ -36,7 +36,7 @@
   "行军篇": 7,
   "地形篇": 5,
   "九地篇": 8,
-  "火攻篇": 2
+  "火攻篇": 3
  },
  "chapters": [
   {
@@ -6258,7 +6258,7 @@
    "pian": "火攻篇",
    "pian_no": 12,
    "zhang_no": 2,
-   "title": "火攻·发火有时",
+   "title": "火攻·因五火之变",
    "section_count": 14,
    "题目": "火发之后，胜在应。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ058.md",
@@ -6273,91 +6273,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 505317,
-   "full_end": 513377,
+   "full_end": 513380,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 505350,
-     "end": 505620
+     "start": 505353,
+     "end": 505623
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 505620,
-     "end": 506030
+     "start": 505623,
+     "end": 506033
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 506030,
-     "end": 506890
+     "start": 506033,
+     "end": 506893
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 506890,
-     "end": 507539
+     "start": 506893,
+     "end": 507542
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 507539,
-     "end": 508000
+     "start": 507542,
+     "end": 508003
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 508000,
-     "end": 508626
+     "start": 508003,
+     "end": 508629
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 508626,
-     "end": 509048
+     "start": 508629,
+     "end": 509051
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 509048,
-     "end": 509703
+     "start": 509051,
+     "end": 509706
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 509703,
-     "end": 510074
+     "start": 509706,
+     "end": 510077
     },
     {
      "no": "十、时代之问",
      "title": "十、时代之问",
-     "start": 510074,
-     "end": 510275
+     "start": 510077,
+     "end": 510278
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 510275,
-     "end": 510889
+     "start": 510278,
+     "end": 510892
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 510889,
-     "end": 511428
+     "start": 510892,
+     "end": 511431
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 511428,
-     "end": 512066
+     "start": 511431,
+     "end": 512069
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 512066,
-     "end": 513377
+     "start": 512069,
+     "end": 513380
+    }
+   ]
+  },
+  {
+   "id": "SZ059",
+   "slug": "sz059",
+   "pian": "火攻篇",
+   "pian_no": 12,
+   "zhang_no": 3,
+   "title": "火攻·不修其功",
+   "section_count": 14,
+   "题目": "胜之后，才是真事。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ059.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ059.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz059.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz059.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz059a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz059a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz059b-fei-liu.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz059b-fei-liu.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 513380,
+   "full_end": 521656,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 513413,
+     "end": 513836
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 513836,
+     "end": 514234
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 514234,
+     "end": 514847
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 514847,
+     "end": 515669
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 515669,
+     "end": 516112
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 516112,
+     "end": 516690
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 516690,
+     "end": 517109
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 517109,
+     "end": 517800
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 517800,
+     "end": 518350
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 518350,
+     "end": 518591
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 518591,
+     "end": 519232
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 519232,
+     "end": 519762
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 519762,
+     "end": 520394
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 520394,
+     "end": 521656
     }
    ]
   }
