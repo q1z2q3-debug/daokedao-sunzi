@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">谋攻 · 必以全争于天下</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">同样的结果，可以不用最贵的手段取得——三非是术，必是全之志。</text>
+
+  <text x="44" y="152" font-size="12" fill="#9A4B2A" letter-spacing="2">三 非</text>
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="164" width="420" height="44" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="192">屈 人 之 兵</text>
+    <text x="176" y="192" fill="#9A4B2A">而 非 战</text>
+    <text x="252" y="192" font-size="12" fill="#7C6D5C">以势屈：先使其算出打不赢</text>
+
+    <rect x="44" y="214" width="420" height="44" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="242">拔 人 之 城</text>
+    <text x="176" y="242" fill="#9A4B2A">而 非 攻</text>
+    <text x="252" y="242" font-size="12" fill="#7C6D5C">以谋拔：断援、孤城、示形</text>
+
+    <rect x="44" y="264" width="420" height="44" fill="none" stroke="#E2D9C8"/>
+    <text x="58" y="292">毁 人 之 国</text>
+    <text x="176" y="292" fill="#9A4B2A">而 非 久</text>
+    <text x="252" y="292" font-size="12" fill="#7C6D5C">以速毁：备在前，故成在后</text>
+  </g>
+
+  <line x1="464" y1="186" x2="500" y2="186" stroke="#C9BFAC"/>
+  <line x1="464" y1="236" x2="500" y2="236" stroke="#C9BFAC"/>
+  <line x1="464" y1="286" x2="500" y2="286" stroke="#C9BFAC"/>
+
+  <rect x="500" y="164" width="216" height="144" fill="none" stroke="#9A4B2A"/>
+  <text x="608" y="196" font-size="15" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">必 以 全</text>
+  <text x="608" y="220" font-size="15" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">争 于 天 下</text>
+  <text x="608" y="248" font-size="12" fill="#7C6D5C" text-anchor="middle">「必」是原则，不是选项</text>
+  <text x="608" y="268" font-size="12" fill="#7C6D5C" text-anchor="middle">原则容分级，不容例外</text>
+  <text x="608" y="292" font-size="12" fill="#7C6D5C" text-anchor="middle">国不能全，则全军</text>
+
+  <text x="44" y="332" font-size="12" fill="#9A4B2A" letter-spacing="2">一 果 · 两项验收</text>
+  <text x="44" y="358" font-size="13" fill="#3A322A">兵不顿　——　过程：兵员、器械、粮秣、士气，四项不下滑。</text>
+  <text x="44" y="384" font-size="13" fill="#3A322A">利可全　——　结果：客户、团队、口碑，三者能留存。</text>
+  <text x="44" y="408" font-size="12.5" fill="#7C6D5C">兵顿则利不全：虽胜，亦无力收取；此六字可作一切谋攻之结算语。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">以全争，则兵不顿而利可全。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">此谋攻之法也。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ011</text>
+</svg>
