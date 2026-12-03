@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">虚实 · 攻其所必救，乖其所之</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">人有所必救，即有所必动；能动其往，则我为主。</text>
+
+  <rect x="44" y="146" width="300" height="104" fill="none" stroke="#9A4B2A"/>
+  <text x="60" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">拉 · 攻其所必救</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="194">我欲战：敌高垒深沟亦须出</text>
+    <text x="60" y="216">所攻者：根本、粮道、都城</text>
+    <text x="60" y="238">判准一句：不去救，他会失掉什么</text>
+  </g>
+
+  <rect x="416" y="146" width="300" height="104" fill="none" stroke="#E2D9C8"/>
+  <text x="432" y="170" font-size="13" fill="#3A322A" letter-spacing="1">推 · 乖其所之</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="432" y="194">我不欲战：画地而守，敌不得战</text>
+    <text x="432" y="216">所乖者：其向、其程、其期</text>
+    <text x="432" y="238">不在阻其行，只在移其向</text>
+  </g>
+
+  <text x="380" y="186" font-size="15" fill="#9A4B2A" text-anchor="middle">→</text>
+  <text x="380" y="216" font-size="15" fill="#9A4B2A" text-anchor="middle">←</text>
+
+  <text x="44" y="278" font-size="12" fill="#9A4B2A" letter-spacing="2">两术之前提</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="302">进：冲其虚——不可迎，因其空。</text>
+    <text x="44" y="324">退：远不可及——退得早、退得净。</text>
+  </g>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="390" y="302">攻必救者，须能以卒待之。</text>
+    <text x="390" y="324">乖所之者，须能画地而守之。</text>
+  </g>
+
+  <text x="44" y="356" font-size="12" fill="#7C6D5C">史证：桂陵一役，齐军未尝战于邯郸城下，所胜者「牵」字。</text>
+  <text x="44" y="378" font-size="12" fill="#7C6D5C">马陵再用一次：减灶示弱，乖其所之，庞涓自刭。</text>
+  <text x="44" y="400" font-size="12" fill="#7C6D5C">同一人，一拉一推，两术俱足。</text>
+  <text x="44" y="424" font-size="12" fill="#9A4B2A">界：以假情报诱敌在战场可，在商事人事则为欺。</text>
+
+  <line x1="44" y1="448" x2="716" y2="448" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">攻其所必救，乖其所之。</text>
+  <text x="380" y="499" font-size="12" fill="#7C6D5C" text-anchor="middle">我欲战，敌不得不与我战；我不欲战，敌不得与我战。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ023</text>
+</svg>
