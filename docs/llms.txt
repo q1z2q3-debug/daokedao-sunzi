@@ -27,7 +27,7 @@
 - 索引：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/index.json
 - 逐篇源文：https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ001.md … SZ064.md
 - 站点卷首：https://q1z2q3-debug.github.io/daokedao-sunzi/book.html
-- 版本：v0.1.56；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
+- 版本：v0.1.57；许可：正文 CC BY-NC-SA 4.0，经文公有领域。
 
 ## 逐篇（源文）
 
@@ -121,6 +121,7 @@
 - SZ055 九地·常山之蛇— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ055.md
 - SZ056 九地·并敌一向— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ056.md
 
-### 火攻篇（1 章）
+### 火攻篇（2 章）
 
-- SZ057 火攻·火攻有五— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ057.md
+- SZ057 火攻·五火— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ057.md
+- SZ058 火攻·发火有时— https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ058.md

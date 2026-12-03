@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">因五火之变：六应</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">火是「发」，胜在「应」；应迟，则火虚烧。</text>
+
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="142">火发于内　→　早应之于外　　　内烧外不动，火白烧</text>
+    <text x="44" y="164">兵静者　　　→　待而勿攻　　　以我之乱，接彼之整</text>
+    <text x="44" y="186">极其火力　→　可从则从，不可从则止　贪追入伏</text>
+    <text x="44" y="208">可发于外　→　无待于内，以时发　等内应而失时</text>
+    <text x="44" y="230">火发上风　→　无攻下风　　　逆风而攻，自焚</text>
+    <text x="44" y="252">昼风夜止　→　攻在风未止时　风止而后攻，火成烟</text>
+  </g>
+  <text x="44" y="272" font-size="11" fill="#8A7E6D">凡军必知有五火之变，以数守之——数者法数，非法术。</text>
+
+  <rect x="44" y="288" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="308" font-size="11.5" fill="#9A4B2A">火佐：能夺</text>
+  <text x="58" y="328" font-size="11.5" fill="#3A322A">烧其蓄积，断其明日</text>
+  <text x="58" y="346" font-size="11" fill="#8A7E6D">夺者，取其所有而去之</text>
+
+  <rect x="396" y="288" width="320" height="72" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="308" font-size="11.5" fill="#9A4B2A">水佐：能绝</text>
+  <text x="410" y="328" font-size="11.5" fill="#3A322A">断其道路，不能夺其蓄</text>
+  <text x="410" y="346" font-size="11" fill="#8A7E6D">绝者，阻其往来而不取</text>
+
+  <text x="44" y="382" font-size="11" fill="#8A7E6D">史证　夷陵连营数十屯，逊敕「各持一把茅」，自上风发火，一尔势成，破四十余营。</text>
+  <text x="44" y="402" font-size="11" fill="#8A7E6D">其胜之本不在火，在相守七八月之「待」；火只把「待」一夜兑出。</text>
+
+  <line x1="44" y1="440" x2="716" y2="440" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="468" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">以火佐攻者明，以水佐攻者强。</text>
+  <text x="380" y="492" font-size="12" fill="#7C6D5C" text-anchor="middle">手段各有其界，界外强用，皆为自伤。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ058</text>
+</svg>
