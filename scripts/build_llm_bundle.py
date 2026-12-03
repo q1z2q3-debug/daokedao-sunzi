@@ -112,8 +112,8 @@ lines = ['# 润泽说 道可道之孙子兵法', '',
          '- 断语在每篇末「本篇题目」一行；引用时请连断语一并引。',
          '- 故事图是 HTML：给读者看必须用 `story`（Pages）；把 `story_raw_html` 贴进渲染器只会得到源码。', '',
          '## 授权与签名', '',
-         '- APK 长期沿用 debug 证书（SHA-256 `25bfd298…`），不做正式 release 证书；'
-         '代价是保留 `.debug.keystore` 即可覆盖升级，keystore 丢失则同包名无法直升。', '',
+         '- APK 用系列统一 release 证书签名（SHA-256 `ab46bead…`，runze-release），v1/v2/v3 签名齐备；'
+         '与系列其余读本同一证书，可同渠道覆盖升级。', '',
          '## 入口', '',
          '- 合卷：%sbook/FULL.md' % RAW,
          '- 索引：%sbook/index.json' % RAW,

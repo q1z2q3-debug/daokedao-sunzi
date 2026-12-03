@@ -8,12 +8,12 @@
       "ver": "0.1.63",
       "version_code": 163,
       "file": "daokedao-sunzi-v0.1.63.apk",
-      "bytes": 2478878,
-      "sha256": "d18f4b11c1d3e674178cd71aad8d8a5fb5171f9353db95e65daebe1c23e73770",
-      "signed": "debug keystore（SHA-256 25bfd298a886f1dd837e3e84d9a2a37805e6b5295ce631525b89168ddac38536）",
+      "bytes": 2487064,
+      "sha256": "9f9f3431d1e1e1ada04184c373ae1cb996d2a24d8410b68c82f6da0e1dcea464",
+      "signed": "runze-release 统一证书（SHA-256 ab46bead699bce9a355b4b989f8c1ec0b78f5ba13d36f802c9b1facfc74f84ea）；2026-12-04 由 debug 证书 25bfd298 重签，内容资产未变",
       "min_sdk": 21, "target_sdk": 35,
       "release": "https://github.com/q1z2q3-debug/daokedao-sunzi/releases/tag/apk-v0.1.63",
-      "date": "2026-12-03"
+      "date": "2026-12-03（2026-12-04 重签）"
     }
   ]
 }
