@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">四知：半与全</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">三个「胜之半也」，是把「差不多」三个字，从兵家字典里删掉。</text>
+
+  <g font-size="12" fill="#3A322A">
+    <text x="44" y="152">① 知吾卒可击</text><text x="176" y="152" fill="#9A4B2A">而不知敌不可击</text><text x="640" y="152" fill="#9A4B2A">半</text>
+    <text x="44" y="176">② 知敌可击</text><text x="152" y="176" fill="#9A4B2A">而不知吾卒不可击</text><text x="640" y="176" fill="#9A4B2A">半</text>
+    <text x="44" y="200">③ 知敌可击、吾卒可击</text><text x="248" y="200" fill="#9A4B2A">而不知地形不可战</text><text x="640" y="200" fill="#9A4B2A">半</text>
+  </g>
+  <text x="44" y="226" font-size="11.5" fill="#8A7E6D">三半之下，皆有一句同样的注解：还不够。</text>
+
+  <line x1="44" y1="246" x2="716" y2="246" stroke="#DCD5C8"/>
+  <text x="44" y="272" font-size="12" fill="#9A4B2A" letter-spacing="2">全</text>
+  <text x="44" y="296" font-size="12.5" fill="#3A322A">知彼 · 知己 · 知天 · 知地 —— 四知俱备，才叫全。</text>
+  <text x="44" y="320" font-size="12.5" fill="#3A322A">全者，不是必胜，是「条件齐」；动而不迷，举而不穷。</text>
+
+  <text x="44" y="350" font-size="12" fill="#9A4B2A" letter-spacing="2">史证</text>
+  <text x="44" y="374" font-size="11.5" fill="#8A7E6D">李陵五千步卒，知卒可击、知敌可击、亦知地可用；所不知者，是这条路是空的：</text>
+  <text x="44" y="396" font-size="11.5" fill="#8A7E6D">行千里、援兵断、矢五十万尽 —— 漏一知，五千人尽。</text>
+
+
+  <line x1="44" y1="436" x2="716" y2="436" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="15" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">知彼知己，胜乃不殆；知天知地，胜乃可全。</text>
+  <text x="380" y="500" font-size="10.5" fill="#7C6D5C" text-anchor="middle">先学会说「还不够」。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ048</text>
+</svg>
