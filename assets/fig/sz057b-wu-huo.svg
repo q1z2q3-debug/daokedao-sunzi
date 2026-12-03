@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">五火与四备</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="118" font-size="13" fill="#7C6D5C">火不是奇计，是算准了的天加备好了的柴。</text>
+
+  <text x="44" y="144" font-size="12" fill="#9A4B2A" letter-spacing="2">五火 · 烧五处，断五根</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="166">火人　·　营栅人马　→　断敌之当下</text>
+    <text x="44" y="186">火积　·　粮秣积聚　→　断敌之明日</text>
+    <text x="44" y="206">火辎　·　辎重　　　→　断敌之后继</text>
+    <text x="44" y="226">火库　·　府库　　　→　断敌之根</text>
+    <text x="44" y="246">火队　·　通道行伍　→　断敌之脉</text>
+  </g>
+  <text x="44" y="266" font-size="11" fill="#8A7E6D">五者之中，火积最要：人马可聚可散，粮一烧则不可复。</text>
+
+  <rect x="44" y="282" width="672" height="86" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="302" font-size="11.5" fill="#9A4B2A">四备　·　一处失则火不成</text>
+  <text x="58" y="322" font-size="11.5" fill="#3A322A">因：何以起（风、燥、内应）　　具：何以燃（艾、荻、薪、油）</text>
+  <text x="58" y="342" font-size="11.5" fill="#3A322A">时：天之燥　　　　　　　　　日：风起之日</text>
+  <text x="58" y="360" font-size="11" fill="#8A7E6D">「烟火必素具」：八成胜负在战前，不在点火那一瞬。</text>
+
+  <text x="44" y="388" font-size="11.5" fill="#3A322A">古候风以月在箕、壁、翼、轸四宿；今有气象，可代其术。</text>
+  <text x="44" y="410" font-size="11" fill="#8A7E6D">史证　赤壁十艘火船、燥荻灌油、一日东南风急，延烧北船岸营。</text>
+  <text x="44" y="430" font-size="11" fill="#8A7E6D">然而胜负之本在孙刘之合与曹军之疫——故曰「以火佐攻者明」。</text>
+
+  <line x1="44" y1="448" x2="716" y2="448" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">发火有时，起火有日。</text>
+  <text x="380" y="497" font-size="12" fill="#7C6D5C" text-anchor="middle">火能放大胜负，不能代替胜负。</text>
+  <text x="716" y="516" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ057</text>
+</svg>
