@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">处军（上）：山与水</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">处军之法，先自保，再言胜；所避者三：绝顶、背水、下流。</text>
+
+  <rect x="44" y="140" width="320" height="200" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="60" y="168" font-size="13" fill="#9A4B2A" letter-spacing="2">山之军</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="60" y="196">绝山依谷</text><text x="60" y="214" font-size="11" fill="#8A7E6D">傍谷而行，取水草</text>
+    <text x="60" y="242">视生处高</text><text x="60" y="260" font-size="11" fill="#8A7E6D">向阳、有路、有视野</text>
+    <text x="60" y="288">战隆无登</text><text x="60" y="306" font-size="11" fill="#8A7E6D">敌已据高，不仰攻</text>
+  </g>
+
+  <rect x="396" y="140" width="320" height="200" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="412" y="168" font-size="13" fill="#9A4B2A" letter-spacing="2">水之军</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="412" y="196">绝水必远水</text><text x="412" y="214" font-size="11" fill="#8A7E6D">渡后离水而营</text>
+    <text x="412" y="242">半济而击之</text><text x="412" y="260" font-size="11" fill="#8A7E6D">以整击乱，取时间差</text>
+    <text x="412" y="288">无附于水而迎客</text><text x="412" y="306" font-size="11" fill="#8A7E6D">不背水；无迎水流，不居下</text>
+  </g>
+
+  <text x="44" y="366" font-size="12" fill="#9A4B2A" letter-spacing="2">两句皆重「生」</text>
+  <text x="44" y="390" font-size="12.5" fill="#3A322A">山：视生处高 —— 高而绝地，高亦是死；高而有出路，才叫生地。</text>
+  <text x="44" y="412" font-size="12.5" fill="#3A322A">水：视生处高、无迎水流 —— 地不同，理相同。</text>
+  <text x="44" y="436" font-size="11.5" fill="#8A7E6D">史证：泓水两请而不击，楚既济成列，宋师败绩——非不知法，是不肯用。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">不把自己放到绝处。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">视生处高，无迎水流。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ037</text>
+</svg>
