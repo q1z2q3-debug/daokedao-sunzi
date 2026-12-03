@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">六地：谁先到，谁好退</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="124" font-size="14" fill="#7C6D5C">六地不是六种风景，是六种关系；地之道，将之至任。</text>
+
+  <g font-size="11.5">
+    <text x="44" y="150" fill="#9A4B2A" letter-spacing="1">形</text>
+    <text x="100" y="150" fill="#9A4B2A" letter-spacing="1">关系</text>
+    <text x="252" y="150" fill="#9A4B2A" letter-spacing="1">法</text>
+    <line x1="44" y1="160" x2="716" y2="160" stroke="#DCD5C8"/>
+  </g>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="184">通</text><text x="100" y="184" fill="#7C6D5C">彼此皆可往来</text><text x="252" y="184">先居高阳，利粮道</text>
+    <text x="44" y="208">挂</text><text x="100" y="208" fill="#7C6D5C">可往而难返</text><text x="252" y="208">敌无备则出；有备不出</text>
+    <text x="44" y="232">支</text><text x="100" y="232" fill="#7C6D5C">我出不利，彼出亦不利</text><text x="252" y="232">我不先出；引去，令敌半出而击</text>
+    <text x="44" y="256">隘</text><text x="100" y="256" fill="#7C6D5C">两山夹一谷</text><text x="252" y="256">先居必盈；敌盈勿从，不盈从之</text>
+    <text x="44" y="280">险</text><text x="100" y="280" fill="#7C6D5C">山高水深</text><text x="252" y="280">先居高阳；敌先则引去</text>
+    <text x="44" y="304">远</text><text x="100" y="304" fill="#7C6D5C">势均而相距远</text><text x="252" y="304">难挑战；战而不利</text>
+  </g>
+
+  <line x1="44" y1="322" x2="716" y2="322" stroke="#DCD5C8"/>
+  <text x="44" y="348" font-size="12" fill="#9A4B2A" letter-spacing="2">三处算术</text>
+  <g font-size="12" fill="#3A322A">
+    <text x="44" y="372">粮道 —— 通形之首，重过高阳。</text>
+    <text x="44" y="394">退路 —— 挂形之问：败了，我退得回来吗？</text>
+    <text x="44" y="416">盈 —— 隘形之量：口宽几何，我兵几何，塞满否？</text>
+  </g>
+  <text x="44" y="438" font-size="11.5" fill="#8A7E6D">史证：井陉口赵兵二十万而不塞，陈馀空壁逐利——口在而兵出，口即空门。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">地之道，将之至任。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">不识地，是将之罪，非地之过。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ044</text>
+</svg>
