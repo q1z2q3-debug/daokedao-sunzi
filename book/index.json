@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.31",
- "count": 32,
+ "version": "0.1.32",
+ "count": 33,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 303986,
- "section_total": 448,
+ "full_bytes": 311119,
+ "section_total": 462,
  "sections": [
   "章旨",
   "原文",
@@ -31,7 +31,7 @@
   "形篇": 4,
   "势篇": 4,
   "虚实篇": 5,
-  "军争篇": 6
+  "军争篇": 7
  },
  "chapters": [
   {
@@ -3419,7 +3419,7 @@
    "pian": "军争篇",
    "pian_no": 7,
    "zhang_no": 6,
-   "title": "军争·诸侯之谋",
+   "title": "军争·八戒上",
    "section_count": 14,
    "题目": "不争其所长。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ032.md",
@@ -3434,91 +3434,200 @@
    "fig_height": 540,
    "story_min_height": 1560,
    "full_start": 296742,
-   "full_end": 303986,
+   "full_end": 303983,
    "sections_index": [
     {
      "no": "一",
      "title": "章旨",
-     "start": 296775,
-     "end": 297046
+     "start": 296772,
+     "end": 297043
     },
     {
      "no": "二",
      "title": "原文",
-     "start": 297046,
-     "end": 297144
+     "start": 297043,
+     "end": 297141
     },
     {
      "no": "三",
      "title": "校勘",
-     "start": 297144,
-     "end": 297599
+     "start": 297141,
+     "end": 297596
     },
     {
      "no": "四",
      "title": "字义与句读",
-     "start": 297599,
-     "end": 298046
+     "start": 297596,
+     "end": 298043
     },
     {
      "no": "五",
      "title": "今译",
-     "start": 298046,
-     "end": 298213
+     "start": 298043,
+     "end": 298210
     },
     {
      "no": "六",
      "title": "兵要",
-     "start": 298213,
-     "end": 298950
+     "start": 298210,
+     "end": 298947
     },
     {
      "no": "七",
      "title": "十一家",
-     "start": 298950,
-     "end": 299414
+     "start": 298947,
+     "end": 299411
     },
     {
      "no": "八",
      "title": "分寸与边界",
-     "start": 299414,
-     "end": 300365
+     "start": 299411,
+     "end": 300362
     },
     {
      "no": "九",
      "title": "义理",
-     "start": 300365,
-     "end": 300871
+     "start": 300362,
+     "end": 300868
     },
     {
      "no": "十",
      "title": "时代之问",
-     "start": 300871,
-     "end": 301210
+     "start": 300868,
+     "end": 301207
     },
     {
      "no": "十一",
      "title": "跨典",
-     "start": 301210,
-     "end": 301777
+     "start": 301207,
+     "end": 301774
     },
     {
      "no": "十二",
      "title": "存疑",
-     "start": 301777,
-     "end": 302310
+     "start": 301774,
+     "end": 302307
     },
     {
      "no": "十三",
      "title": "双卡",
-     "start": 302310,
-     "end": 302810
+     "start": 302307,
+     "end": 302807
     },
     {
      "no": "十四",
      "title": "少年读",
-     "start": 302810,
-     "end": 303986
+     "start": 302807,
+     "end": 303983
+    }
+   ]
+  },
+  {
+   "id": "SZ033",
+   "slug": "sz033",
+   "pian": "军争篇",
+   "pian_no": 7,
+   "zhang_no": 7,
+   "title": "军争·用兵八诫",
+   "section_count": 14,
+   "题目": "围师必阙。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ033.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ033.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz033.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz033.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz033a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz033a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz033b-si-wu-xia.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz033b-si-wu-xia.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 303983,
+   "full_end": 311119,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 304016,
+     "end": 304367
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 304367,
+     "end": 304447
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 304447,
+     "end": 304866
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 304866,
+     "end": 305292
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 305292,
+     "end": 305444
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 305444,
+     "end": 306115
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 306115,
+     "end": 306570
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 306570,
+     "end": 307509
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 307509,
+     "end": 307949
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 307949,
+     "end": 308252
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 308252,
+     "end": 308875
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 308875,
+     "end": 309462
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 309462,
+     "end": 309935
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 309935,
+     "end": 311119
     }
    ]
   }
