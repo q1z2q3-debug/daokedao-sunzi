@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.50",
- "count": 51,
+ "version": "0.1.51",
+ "count": 52,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 456607,
- "section_total": 714,
+ "full_bytes": 465021,
+ "section_total": 728,
  "sections": [
   "章旨",
   "原文",
@@ -35,7 +35,7 @@
   "九变篇": 3,
   "行军篇": 7,
   "地形篇": 5,
-  "九地篇": 3
+  "九地篇": 4
  },
  "chapters": [
   {
@@ -5594,6 +5594,115 @@
      "title": "少年读",
      "start": 455205,
      "end": 456607
+    }
+   ]
+  },
+  {
+   "id": "SZ052",
+   "slug": "sz052",
+   "pian": "九地篇",
+   "pian_no": 11,
+   "zhang_no": 4,
+   "title": "九地·投之无所往",
+   "section_count": 14,
+   "题目": "把不确定留给敌。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ052.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ052.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz052.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz052.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz052a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz052a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz052b-jiang-jun-zhi-shi.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz052b-jiang-jun-zhi-shi.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 456607,
+   "full_end": 465021,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 456643,
+     "end": 456925
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 456925,
+     "end": 457314
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 457314,
+     "end": 458102
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 458102,
+     "end": 458833
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 458833,
+     "end": 459246
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 459246,
+     "end": 459827
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 459827,
+     "end": 460258
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 460258,
+     "end": 461161
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 461161,
+     "end": 461517
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 461517,
+     "end": 461802
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 461802,
+     "end": 462425
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 462425,
+     "end": 463063
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 463063,
+     "end": 463613
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 463613,
+     "end": 465021
     }
    ]
   }

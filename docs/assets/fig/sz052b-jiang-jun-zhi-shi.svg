@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">将军之事：四层</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">不确定留给敌，确定留给自己。</text>
+
+  <text x="44" y="145" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 体</text>
+  <rect x="44" y="155" width="320" height="52" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="175" font-size="11.5" fill="#9A4B2A">静以幽</text>
+  <text x="58" y="194" font-size="11.5" fill="#3A322A">将不轻言，不乱色；色动则军动</text>
+  <rect x="396" y="155" width="320" height="52" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="175" font-size="11.5" fill="#9A4B2A">正以治</text>
+  <text x="410" y="194" font-size="11.5" fill="#3A322A">法简、令一、赏罚信；无此则静成钝</text>
+
+  <text x="44" y="235" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 术（三易）</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="257">易其事、革其谋　→　使人无识</text>
+    <text x="44" y="276">易其居、迂其途　→　使人不得虑</text>
+    <text x="44" y="295">愚士卒之耳目　　→　不使先知而自扰</text>
+  </g>
+
+  <text x="44" y="327" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 决</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="349">帅与之期，如登高而去其梯　·　深入诸侯之地，发其机</text>
+    <text x="44" y="368">焚舟破釜：断其犹疑，非断其生</text>
+  </g>
+
+  <text x="44" y="398" font-size="12" fill="#9A4B2A" letter-spacing="2">四 · 责</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="420">若驱群羊，驱往驱来，莫知所之</text>
+  </g>
+  <text x="44" y="439" font-size="11.5" fill="#8A7E6D">众不知，则赖将；将若不明，众即成真羊。</text>
+
+  <line x1="44" y1="456" x2="716" y2="456" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="481" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">聚三军之众，投之于险，此谓将军之事也。</text>
+  <text x="380" y="503" font-size="12" fill="#7C6D5C" text-anchor="middle">众莫知所之，而将须尽知所之。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ052</text>
+</svg>
