@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">谋攻 · 全国为上</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">全者是保全其组织；破者是打断其组织——损益在此分。</text>
+
+  <text x="44" y="150" font-size="12" fill="#7C6D5C" letter-spacing="1">级</text>
+  <text x="196" y="150" font-size="12" fill="#9A4B2A" letter-spacing="2">全 · 上</text>
+  <text x="468" y="150" font-size="12" fill="#7C6D5C" letter-spacing="2">破 · 次</text>
+
+  <g font-size="13" fill="#3A322A">
+    <rect x="44" y="160" width="96" height="26" fill="none" stroke="#EDE6DA"/><text x="92" y="178" text-anchor="middle">国</text>
+    <rect x="156" y="160" width="300" height="26" fill="none" stroke="#9A4B2A"/><text x="170" y="178">使其完整而降，不加兵燹</text>
+    <rect x="468" y="160" width="248" height="26" fill="none" stroke="#E2D9C8"/><text x="482" y="178">破其国，残其民</text>
+
+    <rect x="44" y="192" width="96" height="26" fill="none" stroke="#EDE6DA"/><text x="92" y="210" text-anchor="middle">军</text>
+    <rect x="156" y="192" width="300" height="26" fill="none" stroke="#9A4B2A"/><text x="170" y="210">使其编制、指挥俱在</text>
+    <rect x="468" y="192" width="248" height="26" fill="none" stroke="#E2D9C8"/><text x="482" y="210">击溃其阵，断其号令</text>
+
+    <rect x="44" y="224" width="96" height="26" fill="none" stroke="#EDE6DA"/><text x="92" y="242" text-anchor="middle">旅</text>
+    <rect x="156" y="224" width="300" height="26" fill="none" stroke="#9A4B2A"/><text x="170" y="242">使其部伍不乱</text>
+    <rect x="468" y="224" width="248" height="26" fill="none" stroke="#E2D9C8"/><text x="482" y="242">散其部伍</text>
+
+    <rect x="44" y="256" width="96" height="26" fill="none" stroke="#EDE6DA"/><text x="92" y="274" text-anchor="middle">卒</text>
+    <rect x="156" y="256" width="300" height="26" fill="none" stroke="#9A4B2A"/><text x="170" y="274">使其百人如一人</text>
+    <rect x="468" y="256" width="248" height="26" fill="none" stroke="#E2D9C8"/><text x="482" y="274">折其什伍</text>
+
+    <rect x="44" y="288" width="96" height="26" fill="none" stroke="#EDE6DA"/><text x="92" y="306" text-anchor="middle">伍</text>
+    <rect x="156" y="288" width="300" height="26" fill="none" stroke="#9A4B2A"/><text x="170" y="306">使其五人相依</text>
+    <rect x="468" y="288" width="248" height="26" fill="none" stroke="#E2D9C8"/><text x="482" y="306">五人各自逃生</text>
+  </g>
+
+  <text x="44" y="342" font-size="13" fill="#7C6D5C">百战百胜　——　每胜皆破；胜得漂亮，仍是破。</text>
+  <text x="44" y="366" font-size="13" fill="#9A4B2A">不战而屈　——　组织未断，人心已服；胜在算上，不在阵上。</text>
+
+  <text x="44" y="398" font-size="12.5" fill="#7C6D5C">屈须三件：势（对方算过打不赢）· 利（对方算过和更好）· 信（对方信你不加码）。</text>
+  <text x="44" y="422" font-size="12.5" fill="#7C6D5C">缺信则「屈」成「诈」：今日屈，明日叛。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="19" fill="#9A4B2A" text-anchor="middle" letter-spacing="2">善之善者，不战而屈。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ009</text>
+</svg>
