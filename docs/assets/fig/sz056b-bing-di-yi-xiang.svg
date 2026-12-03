@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">并敌一向：听、聚、决</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="119" font-size="13" fill="#7C6D5C">千里杀将，靠的不是兵多，是「一向」。</text>
+
+  <rect x="44" y="134" width="208" height="56" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="153" font-size="11.5" fill="#9A4B2A">一 · 听</text>
+  <text x="58" y="173" font-size="11" fill="#3A322A">顺详敌意</text>
+  <rect x="272" y="134" width="208" height="56" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="286" y="153" font-size="11.5" fill="#9A4B2A">二 · 聚</text>
+  <text x="286" y="173" font-size="11" fill="#3A322A">并敌一向</text>
+  <rect x="500" y="134" width="216" height="56" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="514" y="153" font-size="11.5" fill="#9A4B2A">三 · 决</text>
+  <text x="514" y="173" font-size="11" fill="#3A322A">千里杀将</text>
+  <text x="260" y="168" font-size="13" fill="#C9BFAC">→</text>
+  <text x="490" y="168" font-size="13" fill="#C9BFAC">→</text>
+
+  <text x="44" y="216" font-size="12" fill="#9A4B2A" letter-spacing="2">决之前：三事</text>
+  <g font-size="11.5" fill="#3A322A">
+    <text x="44" y="238">夷关折符，无通其使　·　事未发先封，泄则巧无所施</text>
+    <text x="44" y="258">厉于廊庙之上，以诛其事　·　先算而后动</text>
+    <text x="44" y="278">敌人开阖，必亟入之　·　缝隙一出，即入不复疑</text>
+    <text x="44" y="298">先其所爱，微与之期　·　打其必救，略露其期</text>
+    <text x="44" y="318">践墨随敌，以决战事　·　守法度而随敌变</text>
+  </g>
+
+  <rect x="44" y="334" width="320" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="354" font-size="11.5" fill="#9A4B2A">始如处女</text>
+  <text x="58" y="374" font-size="11" fill="#3A322A">静而不动，使敌开户</text>
+  <text x="58" y="394" font-size="11" fill="#8A7E6D">静之目的，是等那一下</text>
+
+  <rect x="396" y="334" width="320" height="76" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="354" font-size="11.5" fill="#9A4B2A">后如脱兔</text>
+  <text x="410" y="374" font-size="11" fill="#3A322A">动而极疾，敌不及拒</text>
+  <text x="410" y="394" font-size="11" fill="#8A7E6D">中间不许半静半动</text>
+
+  <text x="44" y="430" font-size="11" fill="#8A7E6D">史证　李愬示弱于唐州，降将尽言蔡之虚实；雪夜百二十里入悬瓠，擒吴元济。三十余年之叛，一夕而定。</text>
+
+  <line x1="44" y1="446" x2="716" y2="446" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">始如处女，敌人开户；后如脱兔，敌不及拒。</text>
+  <text x="380" y="496" font-size="12" fill="#7C6D5C" text-anchor="middle">九地八章至此收：地是处境，向是决。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ056</text>
+</svg>

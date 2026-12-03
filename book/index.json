@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.54",
- "count": 55,
+ "version": "0.1.55",
+ "count": 56,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 489161,
- "section_total": 770,
+ "full_bytes": 497741,
+ "section_total": 784,
  "sections": [
   "章旨",
   "原文",
@@ -35,7 +35,7 @@
   "九变篇": 3,
   "行军篇": 7,
   "地形篇": 5,
-  "九地篇": 7
+  "九地篇": 8
  },
  "chapters": [
   {
@@ -5930,7 +5930,7 @@
    "pian": "九地篇",
    "pian_no": 11,
    "zhang_no": 7,
-   "title": "九地·为兵之道",
+   "title": "九地·常山之蛇",
    "section_count": 14,
    "题目": "联生于同舟。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ055.md",
@@ -6030,6 +6030,115 @@
      "title": "少年读",
      "start": 488026,
      "end": 489161
+    }
+   ]
+  },
+  {
+   "id": "SZ056",
+   "slug": "sz056",
+   "pian": "九地篇",
+   "pian_no": 11,
+   "zhang_no": 8,
+   "title": "九地·率然之蛇",
+   "section_count": 14,
+   "题目": "一向而后决。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ056.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ056.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz056.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz056.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz056a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz056a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz056b-bing-di-yi-xiang.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz056b-bing-di-yi-xiang.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 489161,
+   "full_end": 497741,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 489194,
+     "end": 489530
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 489530,
+     "end": 489886
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 489886,
+     "end": 490707
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 490707,
+     "end": 491502
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 491502,
+     "end": 492023
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 492023,
+     "end": 492658
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 492658,
+     "end": 493089
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 493089,
+     "end": 493837
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 493837,
+     "end": 494264
+    },
+    {
+     "no": "十、时代之问",
+     "title": "十、时代之问",
+     "start": 494264,
+     "end": 494484
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 494484,
+     "end": 495068
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 495068,
+     "end": 495453
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 495453,
+     "end": 496234
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 496234,
+     "end": 497741
     }
    ]
   }
