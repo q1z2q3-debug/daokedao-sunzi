@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">九变 · 五不：舍而后能</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">五句五个「不」，皆非不能，是不为；兵家之难在舍。</text>
+
+  <g font-size="12.5">
+    <text x="44" y="158" fill="#9A4B2A">涂有所不由</text><text x="392" y="158" fill="#7C6D5C">不是不走，是另有一条可达之路</text>
+    <text x="44" y="184" fill="#9A4B2A">军有所不击</text><text x="392" y="184" fill="#7C6D5C">不碰其锐，另取其虚</text>
+    <text x="44" y="210" fill="#9A4B2A">城有所不攻</text><text x="392" y="210" fill="#7C6D5C">克之而损，不若困之而降</text>
+    <text x="44" y="236" fill="#9A4B2A">地有所不争</text><text x="392" y="236" fill="#7C6D5C">争之而不能守，争亦无益</text>
+    <text x="44" y="262" fill="#9A4B2A">君命有所不受</text><text x="392" y="262" fill="#7C6D5C">在外、事急、命违实，三者俱备</text>
+  </g>
+
+  <line x1="44" y1="286" x2="716" y2="286" stroke="#DCD5C8"/>
+  <text x="44" y="312" font-size="12" fill="#9A4B2A" letter-spacing="2">「不受」之三条件</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="336">一　将在外　　二　事在急　　三　君命与实情相违</text>
+  </g>
+  <text x="44" y="358" font-size="12" fill="#7C6D5C">三者缺一，即为专擅；取权者，须同时担责。</text>
+
+  <text x="44" y="388" font-size="12" fill="#9A4B2A" letter-spacing="2">五不之账</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="412">不做这件事，省下什么？换得什么？最坏如何？</text>
+  </g>
+  <text x="44" y="436" font-size="12" fill="#7C6D5C">史证：穰苴斩庄贾、斩使者之仆，晋燕自罢——不为而后能为。</text>
+
+  <line x1="44" y1="452" x2="716" y2="452" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="478" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">有所不为而后能为。</text>
+  <text x="380" y="502" font-size="12" fill="#7C6D5C" text-anchor="middle">君命有所不受——其权有界，其责无尽。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ035</text>
+</svg>
