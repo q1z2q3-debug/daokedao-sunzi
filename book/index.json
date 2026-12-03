@@ -1,13 +1,13 @@
 {
  "book": "润泽说 道可道之孙子兵法",
- "version": "0.1.24",
- "count": 25,
+ "version": "0.1.25",
+ "count": 26,
  "total": 64,
  "license": "CC BY-NC-SA 4.0",
  "author": "润泽（Runze）",
  "full": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/FULL.md",
- "full_bytes": 247930,
- "section_total": 350,
+ "full_bytes": 256520,
+ "section_total": 364,
  "sections": [
   "章旨",
   "原文",
@@ -30,7 +30,7 @@
   "谋攻篇": 5,
   "形篇": 4,
   "势篇": 4,
-  "虚实篇": 4
+  "虚实篇": 5
  },
  "chapters": [
   {
@@ -2655,7 +2655,7 @@
    "pian": "虚实篇",
    "pian_no": 6,
    "zhang_no": 4,
-   "title": "虚实·策之形之",
+   "title": "虚实·因敌变化",
    "section_count": 14,
    "题目": "兵因敌而制胜。",
    "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ025.md",
@@ -2755,6 +2755,115 @@
      "title": "少年读",
      "start": 246547,
      "end": 247930
+    }
+   ]
+  },
+  {
+   "id": "SZ026",
+   "slug": "sz026",
+   "pian": "虚实篇",
+   "pian_no": 6,
+   "zhang_no": 5,
+   "title": "虚实·兵形象水",
+   "section_count": 14,
+   "题目": "策之角之。",
+   "md": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ026.md",
+   "md_raw": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/book/ascii/SZ026.md",
+   "page": "https://q1z2q3-debug.github.io/daokedao-sunzi/ch/sz026.html",
+   "page_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/ch/sz026.html",
+   "story": "https://q1z2q3-debug.github.io/daokedao-sunzi/fig/sz026a.html",
+   "story_raw_html": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/docs/fig/sz026a.html",
+   "fig": "https://q1z2q3-debug.github.io/daokedao-sunzi/assets/fig/sz026b-ce-zhi-jiao-zhi.svg",
+   "fig_raw_svg": "https://raw.githubusercontent.com/q1z2q3-debug/daokedao-sunzi/main/assets/fig/sz026b-ce-zhi-jiao-zhi.svg",
+   "fig_width": 760,
+   "fig_height": 540,
+   "story_min_height": 1560,
+   "full_start": 247930,
+   "full_end": 256520,
+   "sections_index": [
+    {
+     "no": "一",
+     "title": "章旨",
+     "start": 247963,
+     "end": 248401
+    },
+    {
+     "no": "二",
+     "title": "原文",
+     "start": 248401,
+     "end": 248763
+    },
+    {
+     "no": "三",
+     "title": "校勘",
+     "start": 248763,
+     "end": 249309
+    },
+    {
+     "no": "四",
+     "title": "字义与句读",
+     "start": 249309,
+     "end": 250083
+    },
+    {
+     "no": "五",
+     "title": "今译",
+     "start": 250083,
+     "end": 250595
+    },
+    {
+     "no": "六",
+     "title": "兵要",
+     "start": 250595,
+     "end": 251314
+    },
+    {
+     "no": "七",
+     "title": "十一家",
+     "start": 251314,
+     "end": 251778
+    },
+    {
+     "no": "八",
+     "title": "分寸与边界",
+     "start": 251778,
+     "end": 252714
+    },
+    {
+     "no": "九",
+     "title": "义理",
+     "start": 252714,
+     "end": 253163
+    },
+    {
+     "no": "十",
+     "title": "时代之问",
+     "start": 253163,
+     "end": 253499
+    },
+    {
+     "no": "十一",
+     "title": "跨典",
+     "start": 253499,
+     "end": 254115
+    },
+    {
+     "no": "十二",
+     "title": "存疑",
+     "start": 254115,
+     "end": 254681
+    },
+    {
+     "no": "十三",
+     "title": "双卡",
+     "start": 254681,
+     "end": 255157
+    },
+    {
+     "no": "十四",
+     "title": "少年读",
+     "start": 255157,
+     "end": 256520
     }
    ]
   }

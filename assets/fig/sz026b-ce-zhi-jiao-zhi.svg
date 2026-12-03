@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">虚实 · 策之角之，战胜不复</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">知不是灵感，是四道工序：算、试、示、较。</text>
+
+  <text x="44" y="154" font-size="12" fill="#9A4B2A" letter-spacing="2">四知 · 四道测量</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="180">策之　　　算其计　　得　失　之　计</text>
+    <text x="44" y="202">作之　　　挑其动　　动　静　之　理</text>
+    <text x="44" y="224">形之　　　示其形　　死　生　之　地</text>
+    <text x="44" y="246">角之　　　较其量　　有　余　不　足</text>
+  </g>
+  <g font-size="11.5" fill="#7C6D5C">
+    <text x="452" y="180">最省</text>
+    <text x="452" y="202">次之</text>
+    <text x="452" y="224">又次之</text>
+    <text x="452" y="246">最费</text>
+  </g>
+  <text x="452" y="272" font-size="12" fill="#9A4B2A">先策后角，不可倒置。</text>
+
+  <text x="44" y="300" font-size="12" fill="#9A4B2A" letter-spacing="2">形兵之极：至于无形</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="324">无形则深间不能窥，智者不能谋</text>
+    <text x="44" y="346">人皆知我所以胜之形，莫知我所以制胜之形</text>
+  </g>
+  <text x="392" y="324" font-size="12" fill="#7C6D5C">藏得住是躲；变得无规律，才是无形。</text>
+  <text x="392" y="346" font-size="12" fill="#7C6D5C">故其战胜不复，而应形于无穷。</text>
+
+  <text x="44" y="376" font-size="12" fill="#7C6D5C">史证：郾城以麻札刀斫马足破拐子马；颍昌再战，改冲其两翼——一法不用两次。</text>
+  <text x="44" y="398" font-size="12" fill="#7C6D5C">不复者，形也；可复者，理也——废其法，不废其识。</text>
+  <text x="44" y="422" font-size="12" fill="#9A4B2A">界：于敌无形可，于内无信不可；隐其形，不隐其事。</text>
+
+  <line x1="44" y1="448" x2="716" y2="448" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="474" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">策之角之，战胜不复。</text>
+  <text x="380" y="499" font-size="12" fill="#7C6D5C" text-anchor="middle">人皆知我所以胜之形，而莫知吾所以制胜之形。</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ026</text>
+</svg>
