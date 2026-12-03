@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="80" font-size="21" fill="#3A322A" letter-spacing="1.5">兵势 · 以正合以奇胜</text>
+  <line x1="44" y1="94" x2="716" y2="94" stroke="#DCD5C8"/>
+  <text x="44" y="126" font-size="14" fill="#7C6D5C" letter-spacing="0.5">材料有限，组合无穷；正撑得住，奇才偷得成。</text>
+
+  <rect x="44" y="146" width="300" height="120" fill="none" stroke="#E2D9C8"/>
+  <text x="60" y="170" font-size="13" fill="#3A322A" letter-spacing="1">正 · 合</text>
+  <g font-size="12.5" fill="#7C6D5C">
+    <text x="60" y="194">当敌之主力，撑住局面</text>
+    <text x="60" y="216">牵其目、耗其时、定其位</text>
+    <text x="60" y="240">不求出彩，只求不破</text>
+  </g>
+  <text x="60" y="262" font-size="12" fill="#7C6D5C">正垮，则奇无所依。</text>
+
+  <rect x="416" y="146" width="300" height="120" fill="none" stroke="#9A4B2A"/>
+  <text x="432" y="170" font-size="13" fill="#9A4B2A" letter-spacing="1">奇 · 胜</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="432" y="194">出敌不意：时、地、法</text>
+    <text x="432" y="216">不意其一，即为奇</text>
+    <text x="432" y="240">不求多，只求准</text>
+  </g>
+  <text x="432" y="262" font-size="12" fill="#7C6D5C">奇无正，则一击而尽。</text>
+
+  <line x1="344" y1="186" x2="416" y2="186" stroke="#C9BFAC"/>
+  <line x1="416" y1="216" x2="344" y2="216" stroke="#C9BFAC"/>
+  <text x="380" y="180" font-size="11" fill="#7C6D5C" text-anchor="middle">合</text>
+  <text x="380" y="234" font-size="11" fill="#9A4B2A" text-anchor="middle">生</text>
+
+  <text x="44" y="300" font-size="12" fill="#9A4B2A" letter-spacing="2">有限之材，无穷之变</text>
+  <g font-size="12.5" fill="#3A322A">
+    <text x="44" y="324">声不过五　→　五声之变，不可胜听</text>
+    <text x="44" y="346">色不过五　→　五色之变，不可胜观</text>
+    <text x="44" y="368">味不过五　→　五味之变，不可胜尝</text>
+  </g>
+  <text x="430" y="324" font-size="12.5" fill="#3A322A">战势不过奇正　→　奇正之变，不可胜穷</text>
+  <text x="430" y="350" font-size="12" fill="#7C6D5C">奇正相生，如循环之无端。</text>
+  <text x="430" y="372" font-size="12" fill="#7C6D5C">以为奇正有定法者，已落一端。</text>
+
+  <text x="44" y="400" font-size="12" fill="#7C6D5C">界：对敌用奇是兵法，对客户、同伴用「不意」是失道。</text>
+  <text x="44" y="422" font-size="12" fill="#7C6D5C">今日之奇，明日即为敌所知，遂转为正——故须轮换。</text>
+
+  <line x1="44" y1="444" x2="716" y2="444" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="472" font-size="17" fill="#9A4B2A" text-anchor="middle" letter-spacing="1.5">以正合，以奇胜。</text>
+  <text x="380" y="498" font-size="12" fill="#7C6D5C" text-anchor="middle">奇正相生，如循环之无端，孰能穷之？</text>
+  <text x="716" y="514" font-size="11" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ019</text>
+</svg>
