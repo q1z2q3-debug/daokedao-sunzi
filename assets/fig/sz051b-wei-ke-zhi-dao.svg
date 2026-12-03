@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="540" viewBox="0 0 760 540" font-family="Noto Serif SC, Songti SC, serif">
+  <rect width="760" height="540" fill="#F7F4EE"/>
+  <rect x="18" y="16" width="724" height="508" fill="none" stroke="#DCD5C8" stroke-width="1"/>
+
+  <text x="44" y="52" font-size="12" fill="#9A4B2A" letter-spacing="3">图二 · 义理图</text>
+  <text x="44" y="82" font-size="21" fill="#3A322A" letter-spacing="1.5">为客之道：速、专、死</text>
+  <line x1="44" y1="96" x2="716" y2="96" stroke="#DCD5C8"/>
+  <text x="44" y="120" font-size="13" fill="#7C6D5C">客在其外：粮在己家，路在人地，归心最易动。</text>
+
+  <text x="44" y="148" font-size="12" fill="#9A4B2A" letter-spacing="2">一 · 速</text>
+  <g font-size="12" fill="#3A322A">
+    <text x="44" y="170">乘人之不及　·　由不虞之道　·　攻其所不戒</text>
+  </g>
+  <text x="44" y="190" font-size="11" fill="#8A7E6D">速者，备而后快；急者，未备而快。</text>
+
+  <text x="44" y="218" font-size="12" fill="#9A4B2A" letter-spacing="2">二 · 专（深入之四事）</text>
+  <g font-size="12" fill="#3A322A">
+    <text x="44" y="242">深入则专，主人不克　·　掠于饶野，三军足食</text>
+    <text x="44" y="264">谨养而勿劳　·　并气积力　·　运兵计谋，为不可测</text>
+  </g>
+
+  <rect x="44" y="278" width="320" height="70" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="58" y="300" font-size="11.5" fill="#9A4B2A">心力之两面</text>
+  <text x="58" y="322" font-size="11.5" fill="#3A322A">心：入深则专，无二心</text>
+  <text x="58" y="340" font-size="11.5" fill="#3A322A">力：饶野足食、谨养勿劳</text>
+
+  <rect x="396" y="278" width="320" height="70" fill="#FBF8F1" stroke="#DCD5C8"/>
+  <text x="410" y="300" font-size="11.5" fill="#9A4B2A">专之反面</text>
+  <text x="410" y="322" font-size="11.5" fill="#3A322A">入浅则志散，思归则易溃</text>
+  <text x="410" y="340" font-size="11.5" fill="#3A322A">故轻地「使相属」，重地「示不返」</text>
+
+  <text x="44" y="374" font-size="12" fill="#9A4B2A" letter-spacing="2">三 · 死</text>
+  <text x="44" y="398" font-size="13" fill="#3A322A">投之无所往，死且不北；死焉不得，士人尽力。</text>
+  <text x="44" y="420" font-size="11.5" fill="#8A7E6D">末招，非初招：先有专、有食、有力，才可投之无退；否则投之即溃。</text>
+  <text x="44" y="440" font-size="11.5" fill="#8A7E6D">史证：吴军弃舟于淮汭，五战及郢，以三万破楚二十万——断其归心，士气自专。</text>
+
+  <line x1="44" y1="456" x2="716" y2="456" stroke="#9A4B2A" stroke-width="0.8"/>
+  <text x="380" y="480" font-size="16" fill="#9A4B2A" text-anchor="middle" letter-spacing="1">投之无所往，死且不北。</text>
+  <text x="380" y="504" font-size="12" fill="#7C6D5C" text-anchor="middle">断其犹疑，非驱其死。</text>
+  <text x="716" y="514" font-size="10.5" fill="#8A7E6D" text-anchor="end" letter-spacing="2">SZ051</text>
+</svg>
